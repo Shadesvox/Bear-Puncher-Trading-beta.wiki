@@ -47,9 +47,9 @@ cd [our repo folder name]
 
 After running all the above commands you'll want to open config.ini with your favorite text editor. I personally use vi - 
 
-'''
+```
 vi config.ini
-'''
+```
 
 In the file enter your API key after 'pubkey = ' and API Secret after 'privkey = '
 These keys MUST be enabled for trading. They should be the same keys you find in the ProfitTrailer application.properties file under trading_api_key and trading_api_secret.
