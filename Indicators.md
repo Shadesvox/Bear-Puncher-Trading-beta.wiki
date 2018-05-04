@@ -2,8 +2,8 @@ Possibly indicators include:
 
 Abbreviation | Indicator Name
 ____________ | ______________
-**AD**              Chaikin A/D Line
-**ADOSC**           Chaikin A/D Oscillator
+**AD**       |       Chaikin A/D Line
+**ADOSC**    |       Chaikin A/D Oscillator
 **ADX**             Average Directional Movement Index
 **ADXR**            Average Directional Movement Index Rating
 **APO**             Absolute Price Oscillator
