@@ -15,5 +15,8 @@ If you run an unsupported Linux distribution or would rather manually install yo
 #### Linux
 
 #### Windows
+Unzip the file to your preferred location.
+
+Navigate to the location you unzipped to and open config.ini with Notepad++ (if you don't have Notepad++ you can get it here: https://notepad-plus-plus.org/download/v7.5.6.html - automatic! [Notepad++] (https://notepad-plus-plus.org/download/v7.5.6.html)
 
 #### Mac OSX
