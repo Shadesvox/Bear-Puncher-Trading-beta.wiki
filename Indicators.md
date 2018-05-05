@@ -77,3 +77,63 @@ CDLXSIDEGAP3METHODS | Upside/Downside Gap Three Methods
 CMO | Chande Momentum Oscillator
 CORREL | Pearson's Correlation Coefficient (r)
 DEMA | Double Exponential Moving Average
+DX | Directional Movement Index
+EMA | Exponential Moving Average
+HT_DCPERIOD | Hilbert Transform - Dominant Cycle Period
+HT_DCPHASE | Hilbert Transform - Dominant Cycle Phase
+HT_PHASOR | Hilbert Transform - Phasor Components
+HT_SINE | Hilbert Transform - Sinewave
+HT_TRENDLINE | Hilbert Transform - Instantaneous Trendline
+HT_TRENDMODE | Hilbert Transform - Trend vs Cycle Mode
+KAMA | Kaufman Adaptive Moving Average
+LINEARREG | Linear Regression
+LINEARREG_ANGLE | Linear Regression Angle
+LINEARREG_INTERCEPT | Linear Regression Intercept
+LINEARREG_SLOPE | Linear Regression Slope
+MA | All Moving Average
+MACD | Moving Average Convergence / Divergence
+MACDEXT | MACD with controllable MA type
+MAMA | MESA Adaptive Moving Average
+MAX | Highest Value over a specified period
+MAXINDEX | Index of highest value over a specified period
+MEDPRICE | Median Price
+MFI | Money Flow Index
+MIDPOINT | Midpoint over period
+MIDPRICE | Midpoint price over period
+MIN | Lowest value over a specified period
+MININDEX | Index of lowest values over a specified period
+MINMAX | Lowest and highest values over a specified period
+MINMAXINDEX | Indexes of lowest and highest values over a specified period
+MINUS_DI | Minus Directional Indicator
+MINUS_DM | Minus Directional Movement
+MOM | Momentum
+NATR | Naturalized Average True Range
+OBV | On Balance Volume
+PLUS_DI | Plus Directional Indicator
+PPO | Percentage Price Oscillator
+ROC | Rate of change : ((price / prevPrice)-1) * 100
+ROCP | Rate of change percentage: (price-prevPrice) / prevPrice
+ROCR | Rate of change ratio: (price / prevPrive)
+ROCR100 | Rate of change ratio 100 scale: (price / prevPrice) * 100
+RSI | Relative Strength Index
+SAR | Parabolic SAR
+SAREXT | Parabolic SAR - Extended
+SMA | Simple Moving Average
+STDDEV | Standard Deviation
+STOCH | Stochastic
+STOCHF | Stochastic Fast
+STOCHRSI | Stochastic Relative Strength Index
+SUM | Summation
+T3 | Triple Exponential Moving Average (T3)
+TEMA | Triple Exponential Moving Average
+TRANGE | True Range
+TRIMA | Triangular Moving Average
+TRIX | 1 Day rate of change of a Triple Smooth EMA
+TSF | Time Series Forecast
+TYPPRICE | Typical Price
+ULTOSC | Ultimate Oscillator
+VAR | Variance
+WCLPRICE | Weighted Close Price
+WILLR | Williams' %R
+WMA | Weight Moving Average
+
