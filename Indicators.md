@@ -21,12 +21,12 @@ CDL3OUTSIDE | Three Outside Up/Down | https://www.investopedia.com/terms/t/three
 CDL3STARSINSOUTH | Three Stars in the South | https://www.investopedia.com/terms/t/three-stars-south.asp
 CDL3WHITESOLDIERS | Three Advancing White Soldiers | https://www.investopedia.com/terms/t/three_white_soldiers.asp
 CDLABANDONEDBABY | Abandoned Baby | https://www.investopedia.com/terms/b/bullish-abandoned-baby.asp
-CDLADVANCEBLOCK | Advance Block
-CDLBELTHOLD | Belt-hold
-CDLBREAKAWAY | Breakaway
-CDLCLOSINGMARUBOZU | Closing Marubozu
-CDLCONCEALBABYSWALL | Concealing Baby Swallow
-CDLCOUNTERATTACK | Counterattack
+CDLADVANCEBLOCK | Advance Block | https://www.investopedia.com/terms/a/advance-block.asp
+CDLBELTHOLD | Belt-hold | https://www.investopedia.com/terms/b/bullishbelthold.asp
+CDLBREAKAWAY | Breakaway | https://www.investopedia.com/terms/b/breakawaygap.asp
+CDLCLOSINGMARUBOZU | Closing Marubozu | https://www.candlescanner.com/candlestick-patterns/closing-black-marubozu/
+CDLCONCEALBABYSWALL | Concealing Baby Swallow | https://www.candlescanner.com/candlestick-patterns/concealing-baby-swallow/
+CDLCOUNTERATTACK | Counterattack | https://www.investopedia.com/terms/c/counterattack.asp
 CDLDARKCLOUDCOVER | Dark Cloud Cover
 CDLDOJI | Doji
 CDLDOJISTAR | Doji Star
