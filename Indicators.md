@@ -20,9 +20,7 @@ CDL3LINESTRIKE | Three-Line Strike | https://hitandruncandlesticks.com/bullish-t
 CDL3OUTSIDE | Three Outside Up/Down | https://www.investopedia.com/terms/t/three-outside-updown.asp
 CDL3STARSINSOUTH | Three Stars in the South | https://www.investopedia.com/terms/t/three-stars-south.asp
 CDL3WHITESOLDIERS | Three Advancing White Soldiers | https://www.investopedia.com/terms/t/three_white_soldiers.asp
-CDLABANDONEDBABY | Abandoned Baby **Links below | 
-Abandoned Baby | Bearish - https://www.investopedia.com/terms/b/bearish-abandoned-baby.asp | Bullish -
- https://www.investopedia.com/terms/b/bullish-abandoned-baby.asp
+CDLABANDONEDBABY | Abandoned Baby | https://www.investopedia.com/terms/b/bullish-abandoned-baby.asp
 CDLADVANCEBLOCK | Advance Block
 CDLBELTHOLD | Belt-hold
 CDLBREAKAWAY | Breakaway
