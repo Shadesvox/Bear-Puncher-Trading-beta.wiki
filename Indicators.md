@@ -5,22 +5,24 @@ ADOSC | Chaikin A/D Oscillator | https://www.investopedia.com/terms/c/chaikinosc
 ADX | Average Directional Movement Index | https://www.investopedia.com/terms/a/adx.asp
 ADXR | Average Directional Movement Index Rating | https://www.investopedia.com/terms/a/adx.asp
 APO | Absolute Price Oscillator | https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/apo
-AROON | Aroon
-AROONOSC | Arron Oscillator
-ATR | Average True Range
-AVGPRICE | Average Price
-BBANDS | Bollinger Bands
-BETA | Beta
-BOP | Balance of Power
-CCI | Commodity Channel Index
+AROON | Aroon | https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/aroon-indicator
+AROONOSC | Aroon Oscillator | https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/aroon-indicator
+ATR | Average True Range | https://www.investopedia.com/terms/a/atr.asp
+AVGPRICE | Average Price | https://www.investopedia.com/terms/a/averageprice.asp
+BBANDS | Bollinger Bands | https://www.investopedia.com/terms/b/bollingerbands.asp
+BETA | Beta | https://www.investopedia.com/terms/b/beta.asp
+BOP | Balance of Power | 
+CCI | Commodity Channel Index | https://www.investopedia.com/terms/c/commoditychannelindex.asp
 CDL2CROWS | Two Crows
-CDL3BLACKCROWS | Three Black Crows
-CDL3INSIDE | Three Inside Up/Down
-CDL3LINESTRIKE | Three-Line Strike
-CDL3OUTSIDE | Three Outside Up/Down
-CDL3STARSINSOUTH | Three Stars in the South
-CDL3WHITESOLDIERS | Three Advancing White Soldiers
-CDLABANDONEDBABY | Abandoned Baby
+CDL3BLACKCROWS | Three Black Crows | https://www.investopedia.com/terms/t/three_black_crows.asp
+CDL3INSIDE | Three Inside Up/Down | https://www.investopedia.com/terms/t/three-inside-updown.asp
+CDL3LINESTRIKE | Three-Line Strike | https://hitandruncandlesticks.com/bullish-three-line-strike/
+CDL3OUTSIDE | Three Outside Up/Down | https://www.investopedia.com/terms/t/three-outside-updown.asp
+CDL3STARSINSOUTH | Three Stars in the South | https://www.investopedia.com/terms/t/three-stars-south.asp
+CDL3WHITESOLDIERS | Three Advancing White Soldiers | https://www.investopedia.com/terms/t/three_white_soldiers.asp
+CDLABANDONEDBABY | Abandoned Baby **Links below | 
+Abandoned Baby | Bearish - https://www.investopedia.com/terms/b/bearish-abandoned-baby.asp | Bullish -
+ https://www.investopedia.com/terms/b/bullish-abandoned-baby.asp
 CDLADVANCEBLOCK | Advance Block
 CDLBELTHOLD | Belt-hold
 CDLBREAKAWAY | Breakaway
