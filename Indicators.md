@@ -1,10 +1,10 @@
 Abbreviation | Description | Details
 ------------ | ------------- | -------------
 AD | Chaikin A/D Line | Test
-ADOSC | Chaikin A/D Oscillator
-ADX | Average Directional Movement Index
-ADXR | Average Directional Movement Index Rating
-APO | Absolute Price Oscillator
+ADOSC | Chaikin A/D Oscillator | https://www.investopedia.com/terms/c/chaikinoscillator.asp
+ADX | Average Directional Movement Index | https://www.investopedia.com/terms/a/adx.asp
+ADXR | Average Directional Movement Index Rating | https://www.investopedia.com/terms/a/adx.asp
+APO | Absolute Price Oscillator | https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/apo
 AROON | Aroon
 AROONOSC | Arron Oscillator
 ATR | Average True Range
