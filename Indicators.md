@@ -1,6 +1,6 @@
-Abbreviation | Description
------------- | -------------
-AD | Chaikin A/D Line
+Abbreviation | Description | Details
+------------ | ------------- | -------------
+AD | Chaikin A/D Line | Test
 ADOSC | Chaikin A/D Oscillator
 ADX | Average Directional Movement Index
 ADXR | Average Directional Movement Index Rating
