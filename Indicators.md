@@ -61,43 +61,43 @@ CDLONNECK | On-Neck Pattern | https://www.investopedia.com/terms/n/neck-pattern.
 CDLPIERCING | Piercing Pattern | https://www.investopedia.com/terms/piercing-pattern.asp
 CDLRICKSHAWMAN | Rickshaw Man | https://www.investopedia.com/terms/r/rickshaw-man.asp
 CDLRISEFALL3METHODS | Rising/Falling Three Methods | https://www.investopedia.com/terms/r/rising-three-methods.asp
-CDLSEPARATINGLINES | Separating Lines | 
+CDLSEPARATINGLINES | Separating Lines | https://hitandruncandlesticks.com/bullish-separating-lines-pattern/
 CDLSHOOTINGSTAR | Shooting Star | https://www.investopedia.com/terms/s/shootingstar.asp
-CDLSHORTLINE | Short Line Candle | 
-CDLSPINNINGTOP | Spinning Top
-CDLSTALLEDPATTERN | Stalled Pattern
-CDLSTICKSANDWICH | Stick Sandwich
-CDLTAKURI | Takuri (Dragonfly Doji with very long lower shadow)
-CDLTASUKIGAP | Tasuki Gap
-CDLTHRUSTING | Thrusting Pattern
-CDLTRISTAR | Tristar Pattern
-CDLUNIQUE3RIVER | Unique 3 River
-CDLUPSIDEGAP2CROWS | Upside Gap Two Crows
-CDLXSIDEGAP3METHODS | Upside/Downside Gap Three Methods
-CMO | Chande Momentum Oscillator
-CORREL | Pearson's Correlation Coefficient (r)
-DEMA | Double Exponential Moving Average
-DX | Directional Movement Index
-EMA | Exponential Moving Average
-HT_DCPERIOD | Hilbert Transform - Dominant Cycle Period
+CDLSHORTLINE | Short Line Candle | https://www.candlescanner.com/candlestick-patterns/long-and-short-lines/
+CDLSPINNINGTOP | Spinning Top | https://www.investopedia.com/terms/s/spinning-top.asp
+CDLSTALLEDPATTERN | Stalled Pattern | https://www.investopedia.com/terms/s/stalled-pattern.asp
+CDLSTICKSANDWICH | Stick Sandwich | https://www.investopedia.com/terms/s/stick-sanwich.asp
+CDLTAKURI | Takuri (Dragonfly Doji with very long lower shadow) | https://www.candlescanner.com/candlestick-patterns/takuri-line/
+CDLTASUKIGAP | Tasuki Gap | https://www.investopedia.com/terms/u/upside-tasuki-gap.asp
+CDLTHRUSTING | Thrusting Pattern | https://www.investopedia.com/terms/t/thrusting-pattern.asp
+CDLTRISTAR | Tristar Pattern | https://www.investopedia.com/terms/t/tri-star.asp
+CDLUNIQUE3RIVER | Unique 3 River | https://www.investopedia.com/terms/u/unique-three-river.asp
+CDLUPSIDEGAP2CROWS | Upside Gap Two Crows | https://www.investopedia.com/terms/u/upside-gap-two-crows.asp
+CDLXSIDEGAP3METHODS | Upside/Downside Gap Three Methods | https://www.investopedia.com/terms/u/upsidedownside-gap-three-methods.asp
+CMO | Chande Momentum Oscillator | https://www.investopedia.com/terms/c/chandemomentumoscillator.asp
+CORREL | Pearson's Correlation Coefficient (r) | https://www.investopedia.com/terms/p/pearsoncoefficient.asp
+DEMA | Double Exponential Moving Average | https://www.investopedia.com/terms/d/double-exponential-moving-average.asp
+DX | Directional Movement Index | 
+EMA | Exponential Moving Average | https://www.investopedia.com/terms/e/ema.asp
+HT_DCPERIOD | Hilbert Transform - Dominant Cycle Period | **Unable to find good documentation for any HT indicator
 HT_DCPHASE | Hilbert Transform - Dominant Cycle Phase
 HT_PHASOR | Hilbert Transform - Phasor Components
 HT_SINE | Hilbert Transform - Sinewave
 HT_TRENDLINE | Hilbert Transform - Instantaneous Trendline
 HT_TRENDMODE | Hilbert Transform - Trend vs Cycle Mode
-KAMA | Kaufman Adaptive Moving Average
-LINEARREG | Linear Regression
+KAMA | Kaufman Adaptive Moving Average | http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:kaufman_s_adaptive_moving_average
+LINEARREG | Linear Regression | https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/linear-regression
 LINEARREG_ANGLE | Linear Regression Angle
 LINEARREG_INTERCEPT | Linear Regression Intercept
 LINEARREG_SLOPE | Linear Regression Slope
-MA | All Moving Average
-MACD | Moving Average Convergence / Divergence
+MA | All Moving Average | https://www.investopedia.com/terms/m/movingaverage.asp
+MACD | Moving Average Convergence / Divergence | https://www.investopedia.com/terms/m/macd.asp
 MACDEXT | MACD with controllable MA type
-MAMA | MESA Adaptive Moving Average
+MAMA | MESA Adaptive Moving Average 
 MAX | Highest Value over a specified period
 MAXINDEX | Index of highest value over a specified period
 MEDPRICE | Median Price
-MFI | Money Flow Index
+MFI | Money Flow Index | https://www.investopedia.com/terms/m/mfi.asp
 MIDPOINT | Midpoint over period
 MIDPRICE | Midpoint price over period
 MIN | Lowest value over a specified period
@@ -106,34 +106,33 @@ MINMAX | Lowest and highest values over a specified period
 MINMAXINDEX | Indexes of lowest and highest values over a specified period
 MINUS_DI | Minus Directional Indicator
 MINUS_DM | Minus Directional Movement
-MOM | Momentum
-NATR | Naturalized Average True Range
-OBV | On Balance Volume
-PLUS_DI | Plus Directional Indicator
-PPO | Percentage Price Oscillator
+MOM | Momentum | https://www.investopedia.com/terms/m/momentum.asp
+NATR | Naturalized Average True Range | NATR = ATR(n) / Close * 100
+OBV | On Balance Volume | https://www.investopedia.com/terms/o/onbalancevolume.asp
+PLUS_DI | Plus Directional Indicator 
+PPO | Percentage Price Oscillator | https://www.investopedia.com/terms/p/ppo.asp
 ROC | Rate of change : ((price / prevPrice)-1) * 100
 ROCP | Rate of change percentage: (price-prevPrice) / prevPrice
 ROCR | Rate of change ratio: (price / prevPrive)
 ROCR100 | Rate of change ratio 100 scale: (price / prevPrice) * 100
-RSI | Relative Strength Index
-SAR | Parabolic SAR
+RSI | Relative Strength Index | https://www.investopedia.com/terms/r/rsi.asp
+SAR | Parabolic SAR | https://www.investopedia.com/articles/technical/02/042202.asp
 SAREXT | Parabolic SAR - Extended
-SMA | Simple Moving Average
-STDDEV | Standard Deviation
-STOCH | Stochastic
+SMA | Simple Moving Average | https://www.investopedia.com/terms/s/sma.asp
+STDDEV | Standard Deviation | https://www.investopedia.com/terms/s/standarddeviation.asp
+STOCH | Stochastic | https://www.investopedia.com/terms/s/stochasticoscillator.asp
 STOCHF | Stochastic Fast
-STOCHRSI | Stochastic Relative Strength Index
+STOCHRSI | Stochastic Relative Strength Index | https://www.investopedia.com/terms/s/stochrsi.asp
 SUM | Summation
-T3 | Triple Exponential Moving Average (T3)
-TEMA | Triple Exponential Moving Average
+TEMA | Triple Exponential Moving Average | https://www.investopedia.com/terms/t/triple-exponential-moving-average.asp
 TRANGE | True Range
-TRIMA | Triangular Moving Average
-TRIX | 1 Day rate of change of a Triple Smooth EMA
-TSF | Time Series Forecast
+TRIMA | Triangular Moving Average | https://www.thebalance.com/triangular-moving-average-tma-description-and-uses-1031203
+TRIX | 1 Day rate of change of a Triple Smooth EMA | https://www.investopedia.com/articles/technical/02/092402.asp
+TSF | Time Series Forecast | https://www.investopedia.com/terms/t/timeseries.asp
 TYPPRICE | Typical Price
-ULTOSC | Ultimate Oscillator
-VAR | Variance
+ULTOSC | Ultimate Oscillator | https://www.investopedia.com/terms/u/ultimateoscillator.asp
+VAR | Variance | https://www.investopedia.com/terms/v/variance.asp
 WCLPRICE | Weighted Close Price
-WILLR | Williams' %R
-WMA | Weight Moving Average
+WILLR | Williams' %R | https://www.investopedia.com/terms/w/williamsr.asp
+WMA | Weight Moving Average | https://www.thebalance.com/simple-exponential-and-weighted-moving-averages-1031196
 
