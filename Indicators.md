@@ -27,43 +27,43 @@ CDLBREAKAWAY | Breakaway | https://www.investopedia.com/terms/b/breakawaygap.asp
 CDLCLOSINGMARUBOZU | Closing Marubozu | https://www.candlescanner.com/candlestick-patterns/closing-black-marubozu/
 CDLCONCEALBABYSWALL | Concealing Baby Swallow | https://www.candlescanner.com/candlestick-patterns/concealing-baby-swallow/
 CDLCOUNTERATTACK | Counterattack | https://www.investopedia.com/terms/c/counterattack.asp
-CDLDARKCLOUDCOVER | Dark Cloud Cover
-CDLDOJI | Doji
-CDLDOJISTAR | Doji Star
-CDLDRAGONFLYDOJI | Dragonfly Doji
-CDLENGULFING | Engulfing Pattern
-CDLEVENINGDOJISTAR | Evening Doji Star
-CDLEVENINGSTAR | Evening Star
-CDLGAPSIDESIDEWHITE | Up/Down-gap side-by-side white lines
-CDLGRAVESTONEDOJI | Gravestone Doji
-CDLHAMMER | Hammer
-CDLHANGINGMAN | Hanging Man
-CDLHARAMI | Harami Pattern
-CDLHARAMICROSS | Harami Cross Pattern
-CDLHIGHWAVE | High-Wave Candle
-CDLHIKKAKE | Hikakke Pattern
-CDLHIKKAKEMOD | Modified Hikkake Pattern
-CDLHOMINGPIGEON | Homing Pigeon
-CDLIDENTICAL3CROWS | Identical Three Crows
-CDLINNECK | In-Neck Pattern
-CDLINVERTEDHAMMER | Inverted Hammer
-CDLKICKING | Kicking
+CDLDARKCLOUDCOVER | Dark Cloud Cover | https://www.investopedia.com/terms/d/darkcloud.asp
+CDLDOJI | Doji | https://www.investopedia.com/terms/d/doji.asp
+CDLDOJISTAR | Doji Star | https://www.candlesticker.com/Pattern.aspx?lang=en&Pattern=2106
+CDLDRAGONFLYDOJI | Dragonfly Doji | https://www.investopedia.com/terms/d/dragonfly-doji.asp
+CDLENGULFING | Engulfing Pattern | https://www.investopedia.com/terms/b/bullishengulfingpattern.asp
+CDLEVENINGDOJISTAR | Evening Doji Star | https://www.candlesticker.com/Pattern.aspx?lang=en&Pattern=3202
+CDLEVENINGSTAR | Evening Star | https://www.investopedia.com/terms/e/eveningstar.asp
+CDLGAPSIDESIDEWHITE | Up/Down-gap side-by-side white lines | https://www.investopedia.com/terms/u/updown-gap-sidebyside-white-lines.asp
+CDLGRAVESTONEDOJI | Gravestone Doji | https://www.investopedia.com/terms/g/gravestone-doji.asp
+CDLHAMMER | Hammer | https://www.investopedia.com/terms/h/hammer.asp
+CDLHANGINGMAN | Hanging Man | https://www.investopedia.com/terms/h/hangingman.asp
+CDLHARAMI | Harami Pattern | 
+CDLHARAMICROSS | Harami Cross Pattern | https://www.investopedia.com/terms/h/haramicross.asp
+CDLHIGHWAVE | High-Wave Candle | http://www.investinganswers.com/financial-dictionary/technical-analysis/high-wave-candlestick-991
+CDLHIKKAKE | Hikkake Pattern | https://www.investopedia.com/terms/h/hikkakepattern.asp
+CDLHIKKAKEMOD | Modified Hikkake Pattern | https://www.investopedia.com/terms/m/modified-hikkake-pattern.asp
+CDLHOMINGPIGEON | Homing Pigeon | https://www.investopedia.com/terms/b/bullishhomingpigeon.asp
+CDLIDENTICAL3CROWS | Identical Three Crows | https://www.candlescanner.com/candlestick-patterns/identical-three-crows/
+CDLINNECK | In-Neck Pattern | https://www.investopedia.com/terms/n/neck-pattern.asp-0
+CDLINVERTEDHAMMER | Inverted Hammer | https://hitandruncandlesticks.com/inverted-hammer-candlestick-pattern/
+CDLKICKING | Kicking | https://hitandruncandlesticks.com/bullish-kicker-candlestick-pattern/
 CDLKICKINGBYLENGTH | Kicking - Bull/Bear determined by the longer marubozu
-CDLLADDERBOTTOM | Ladder Bottom
-CDLLONGLEGGEDOJI | Long Legged Doji
-CDLLONGLINE | Long Line Candle
-CDLMARUBOZU | Marubozu
-CDLMATCHINGLOW | Matching Low
-CDLMATHOLD | Mat Hold
-CDLMORNINGDOJISTAR | Morning Doji Star
-CDLMORNINGSTAR | Morning Star
-CDLONNECK | On-Neck Pattern
-CDLPIERCING | Piercing Pattern
-CDLRICKSHAWMAN | Rickshaw Man
-CDLRISEFALL3METHODS | Rising/Falling Three Methods
-CDLSEPARATINGLINES | Separating Lines
-CDLSHOOTINGSTAR | Shooting Star
-CDLSHORTLINE | Short Line Candle
+CDLLADDERBOTTOM | Ladder Bottom | https://www.investopedia.com/terms/l/ladder-bottom.asp
+CDLLONGLEGGEDOJI | Long Legged Doji | https://www.investopedia.com/terms/l/long-legged-doji.asp
+CDLLONGLINE | Long Line Candle | https://www.candlescanner.com/candlestick-patterns/long-and-short-lines/
+CDLMARUBOZU | Marubozu | https://hitandruncandlesticks.com/marubozu-candlestick-pattern/
+CDLMATCHINGLOW | Matching Low | https://www.investopedia.com/terms/m/matching-low.asp
+CDLMATHOLD | Mat Hold | https://www.investopedia.com/terms/m/mat-hold-pattern.asp
+CDLMORNINGDOJISTAR | Morning Doji Star | 
+CDLMORNINGSTAR | Morning Star | https://www.investopedia.com/terms/m/morningstar.asp
+CDLONNECK | On-Neck Pattern | https://www.investopedia.com/terms/n/neck-pattern.asp
+CDLPIERCING | Piercing Pattern | https://www.investopedia.com/terms/piercing-pattern.asp
+CDLRICKSHAWMAN | Rickshaw Man | https://www.investopedia.com/terms/r/rickshaw-man.asp
+CDLRISEFALL3METHODS | Rising/Falling Three Methods | https://www.investopedia.com/terms/r/rising-three-methods.asp
+CDLSEPARATINGLINES | Separating Lines | 
+CDLSHOOTINGSTAR | Shooting Star | https://www.investopedia.com/terms/s/shootingstar.asp
+CDLSHORTLINE | Short Line Candle | 
 CDLSPINNINGTOP | Spinning Top
 CDLSTALLEDPATTERN | Stalled Pattern
 CDLSTICKSANDWICH | Stick Sandwich
