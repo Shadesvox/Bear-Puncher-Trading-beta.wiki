@@ -19,7 +19,7 @@ The settings for config.ini trading values are outlined in the 'Trading Configur
 ### Starting your bot for the first time
 Open a command prompt and navigate to your Bearpuncher folder
 
-In command prompt then type - 
+In command prompt or terminal and then type - 
 ```
 python bearpuncher.pyz
 ```
