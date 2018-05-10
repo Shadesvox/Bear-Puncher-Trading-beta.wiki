@@ -82,9 +82,9 @@ Another common use for this would be TEMA7CHANGE > 0 meaning the triple exponent
 for candle patterns you input it like a simple greater than or less than.
 Some patterns have standard and inverted, like the hammer pattern below.
 
-CDLHAMMER > 0 is the standard hammer pattern
+CDLHAMMER > 0 returns true for the standard hammer pattern
 
-CDLHAMMER < 0 is the inverted hammer pattern
+CDLHAMMER < 0 returns true for the inverted hammer pattern
 
 Note: for CDLpatterns use a time period of 0 and do not add the time period at the end of the indicator name.
 
