@@ -1,5 +1,5 @@
 # indicators.json
-this file controls the majority of your buy conditions, this consists of 2 parts, "indicators" and "conditions"
+This file handles the majority of your buy conditions. It consists of 2 parts, "indicators" and "conditions"
 
 ## indicators:
 in the indicators section you declare any indicators you would like to use in conditions. there are 2 mandatory fields and 1 optional field.
