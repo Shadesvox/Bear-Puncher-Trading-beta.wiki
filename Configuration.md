@@ -80,7 +80,7 @@ Another common use for this would be TEMA7CHANGE > 0 meaning the triple exponent
 
 ## Candle Patterns
 for candle patterns you input it like a simple greater than or less than.
-some patterns have a regular and an inverse, like the hammer pattern.
+Some patterns have standard and inverted, like the hammer pattern below.
 
 CDLHAMMER > 0 is the standard hammer pattern
 
