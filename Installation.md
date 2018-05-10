@@ -101,7 +101,22 @@ pip install pandas
 
 pip install python-binance
 
+```
 
-Navigate to the location you unzipped to and open config.ini with Notepad++ - if you don't have Notepad++ you can get it here: https://notepad-plus-plus.org/download/v7.5.6.html
+Navigate to the location you unzipped Bearpuncer to and open config.ini with Notepad++ - if you don't have Notepad++ you can get it here: https://notepad-plus-plus.org/download/v7.5.6.html
+
+The file will look this this:
+
+![Config.ini](https://i.imgur.com/Pq4JDkc.png)
+
+Set 'market' to either ETH or BTC.
+
+Set 'pt_Port' to the same port your ProfitTrailer is on. This is 8081 by default and can be found in application.properties as well.
+
+Set pt_license to your ProfitTrailer license key. It is also found in application.properties.
+
+Save the file.
+
+The settings for config.ini trading values are outlined in the 'Trading Configuration' section.
 
 #### Mac OSX
