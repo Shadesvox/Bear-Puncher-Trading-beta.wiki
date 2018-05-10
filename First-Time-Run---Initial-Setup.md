@@ -1,4 +1,4 @@
-### First Time Run
+### Setting up your license keys
 
 Before starting the bot up we'll want to edit config.ini to enter your license information and so forth. If you're on Windows please make sure you use Notepad++ to open and edit config.ini! Download here: https://notepad-plus-plus.org/download/v7.5.6.html
 
@@ -15,3 +15,13 @@ Set pt_license to your ProfitTrailer license key. It is also found in applicatio
 Save the file.
 
 The settings for config.ini trading values are outlined in the 'Trading Configuration' section.
+
+### Starting your bot for the first time
+Open a command prompt and navigate to your Bearpuncher folder
+
+In command prompt then type - 
+```
+python bearpuncher.pyz
+```
+
+You should see the bot start up! That's it!
