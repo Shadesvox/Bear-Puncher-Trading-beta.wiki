@@ -8,9 +8,9 @@ The file will look this this:
 
 Set 'market' to either ETH or BTC.
 
-Set 'pt_Port' to the same port your ProfitTrailer is on. This is 8081 by default and can be found in application.properties as well.
+Set 'pt_port' to the same port your ProfitTrailer is on. This is 8081 by default and can be found in application.properties as well.
 
-Set pt_license to your ProfitTrailer license key. It is also found in application.properties.
+Set 'pt_license' to your ProfitTrailer license key. It is also found in application.properties.
 
 Save the file.
 
