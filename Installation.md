@@ -22,6 +22,8 @@ sudo bash setuplite.sh
 ```
 _#Note - if the above doesn't work you may need to run 'sudo chmod +x setuplite.sh'_
 
+Once installed please read [https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/First-Time-Run---Initial-Setup](Configuring and Running the Bot) next
+
 ### Manual Installation
 If you run an unsupported Linux distribution or would rather manually install you will need to download BPT from [download zip file].
 
@@ -64,7 +66,8 @@ sudo wget [URL to our repo]
 
 ```
 
-After running all the above commands your bot will be ready to setup and start! Please read [] next
+Once installed please read [https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/First-Time-Run---Initial-Setup](Configuring and Running the Bot) next
+
 
 
 #### Windows
@@ -97,5 +100,6 @@ pip install python-binance
 
 ```
 
-You should now be ready to setup your config and start the bot! Please continue reading []
+Once installed please read [https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/First-Time-Run---Initial-Setup](Configuring and Running the Bot) next
+
 #### Mac OSX
