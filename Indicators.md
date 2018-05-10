@@ -16,7 +16,7 @@ CCI | Commodity Channel Index | [Docs](https://www.investopedia.com/terms/c/comm
 CDL2CROWS | Two Crows
 CDL3BLACKCROWS | Three Black Crows | [Docs](https://www.investopedia.com/terms/t/three_black_crows.asp)
 CDL3INSIDE | Three Inside Up/Down | [Docs](https://www.investopedia.com/terms/t/three-inside-updown.asp)
-CDL3LINESTRIKE | Three-Line Strike | [Docs](https://hitandruncandlesticks.com/bullish-three-line-strike/
+CDL3LINESTRIKE | Three-Line Strike | [Docs](https://hitandruncandlesticks.com/bullish-three-line-strike/)
 CDL3OUTSIDE | Three Outside Up/Down | [Docs](https://www.investopedia.com/terms/t/three-outside-updown.asp)
 CDL3STARSINSOUTH | Three Stars in the South | [Docs](https://www.investopedia.com/terms/t/three-stars-south.asp)
 CDL3WHITESOLDIERS | Three Advancing White Soldiers | [Docs](https://www.investopedia.com/terms/t/three_white_soldiers.asp)
