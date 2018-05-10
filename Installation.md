@@ -74,7 +74,33 @@ The settings for config.ini trading values are outlined in the 'Trading Configur
 
 
 #### Windows
-Unzip the file to your preferred location.
+Download the Bearpuncher zip file here:
+[link]
+
+Extract the contents of the zip file to your preferred location.
+
+Download TA-Lib http://prdownloads.sourceforge.net/ta-lib/ta-lib-0.4.0-msvc.zip
+
+Extract TA-Lib to C:\ta-lib
+
+Download and install Python:
+https://www.python.org/ftp/python/3.6.5/python-3.6.5-amd64.exe
+
+**When installing Python make sure that you check the box to install 'pip'! **
+
+Open a command prompt-
+
+```
+cd C:\directory-where-you-extracted-bearpuncher-to
+cd Installers
+cd Windows
+
+pip install TA_Lib-0.4.17-cp36-cp36m-win-amd64.whl
+
+pip install pandas
+
+pip install python-binance
+
 
 Navigate to the location you unzipped to and open config.ini with Notepad++ - if you don't have Notepad++ you can get it here: https://notepad-plus-plus.org/download/v7.5.6.html
 
