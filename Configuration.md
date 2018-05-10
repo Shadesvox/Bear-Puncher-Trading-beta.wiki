@@ -46,10 +46,10 @@ in the indicators section you declare any indicators you would like to use in co
 
 ## "conditions"
 There are 3 types of conditions currently available
-* simple greater than or less than, denoted as [indicator][timeperiod] < [value] 
+* simple greater than or less than, denoted as `[indicator][timeperiod] < [value] `
 
 
-Example: MFI24 < 35
+Example: `MFI24 < 35`
 
 
 * CHANGE; generally used for things like RSI reversions, this is denoted as [indicator][timeperiod]CHANGE > [value]
@@ -57,7 +57,7 @@ Example: MFI24 < 35
 
 example: RSI14CHANGE > 5, this indicates that the RSI14 has increased by 5 or more between the current candle and the lookback period
 Another common use for this would be TEMA7CHANGE > 0 meaning the triple exponential moving average is increasing.
-* cross_up or cross_down : example EMA7 cross_up EMA14
+* cross_up or cross_down : example `EMA7 cross_up EMA14`
 
 condition groups must each be wrapped in square brackets [] and comma separated, each condition inside must be wrapped in quotes and comma separated.
 
@@ -86,9 +86,9 @@ the names of the groups don't matter, I used 1,2,3,4 for readability but you can
 for candle patterns you input it like a simple greater than or less than.
 Some patterns have standard and inverted, like the hammer pattern below.
 
-CDLHAMMER > 0 returns true for the standard hammer pattern
+`CDLHAMMER > 0 ` returns true for the standard hammer pattern
 
-CDLHAMMER < 0 returns true for the inverted hammer pattern
+`CDLHAMMER < 0` returns true for the inverted hammer pattern
 
 Note: for CDLpatterns use a time period of 0 and do not add the time period at the end of the indicator name.
 
