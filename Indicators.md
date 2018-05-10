@@ -1,7 +1,7 @@
 Abbreviation | Description | Documentation
 ------------ | ------------- | -------------
 AD | Chaikin A/D Line | [Docs](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:accumulation_distribution_line)
-ADOSC | Chaikin A/D Oscillator | https://www.investopedia.com/terms/c/chaikinoscillator.asp
+ADOSC | Chaikin A/D Oscillator | [Docs](https://www.investopedia.com/terms/c/chaikinoscillator.asp)
 ADX | Average Directional Movement Index | https://www.investopedia.com/terms/a/adx.asp
 ADXR | Average Directional Movement Index Rating | https://www.investopedia.com/terms/a/adx.asp
 APO | Absolute Price Oscillator | https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/apo
