@@ -53,11 +53,12 @@ vi config.ini
 ```
 
 The file will look this this:
+
 ![Config.ini](https://i.imgur.com/Pq4JDkc.png)
 
 Set 'market' to either ETH or BTC.
 
-Set 'PT_Port' to the same port your ProfitTrailer is on. This is 8081 by default and can be found in application.properties as well.
+Set 'pt_Port' to the same port your ProfitTrailer is on. This is 8081 by default and can be found in application.properties as well.
 
 Set pt_license to your ProfitTrailer license key. It is also found in application.properties.
 
