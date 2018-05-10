@@ -87,3 +87,10 @@ CDLHAMMER > 0 is the standard hammer pattern
 CDLHAMMER < 0 is the inverted hammer pattern
 
 Note: for CDLpatterns use a time period of 0 and do not add the time period at the end of the indicator name.
+
+
+# Config.ini
+
+buy_value: this is the amount in the base asset (eth/btc) to buy
+
+trailing_value_buy: how long the bot will trail, 0.001 is equal to 0.1%
