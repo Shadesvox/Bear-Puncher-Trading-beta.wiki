@@ -53,7 +53,7 @@ vi config.ini
 ```
 
 The file will look this this:
-![Config.ini](https://imgur.com/a/NGn5NuB)
+![Config.ini](https://imgur.com/Pq4JDkc)
 
 Set 'market' to either ETH or BTC.
 
