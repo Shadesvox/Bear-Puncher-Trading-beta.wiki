@@ -26,9 +26,18 @@ See full details on setting up your own indicators here:
 ### Starting your bot for the first time
 Open a command prompt and navigate to your Bearpuncher folder
 
+You can either run Bearpuncher through pm2 with:
+```
+pm2 start pm2-bearpuncher.json
+```
+
+OR 
+
 In command prompt or terminal and then type - 
 ```
 python bearpuncher.pyz
 ```
+#Note - if you use this method you MUST leave the command prompt window open or the bot will close.
+
 
 You should see the bot start up! That's it!
