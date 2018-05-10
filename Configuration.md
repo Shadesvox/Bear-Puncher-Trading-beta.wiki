@@ -48,6 +48,8 @@ in the indicators section you declare any indicators you would like to use in co
 There are 3 types of conditions currently available
 * simple greater than or less than, denoted as [indicator][timeperiod] < [value] (MFI24 < 35)
 * CHANGE; generally used for things like RSI reversions, this is denoted as [indicator][timeperiod]CHANGE > [value]
+
+
 example: RSI14CHANGE > 5, this indicates that the RSI14 has increased by 5 or more between the current candle and the lookback period
 Another common use for this would be TEMA7CHANGE > 0 meaning the triple exponential moving average is increasing.
 * cross_up or cross_down : example EMA7 cross_up EMA14
