@@ -59,6 +59,10 @@ example: RSI14CHANGE > 5, this indicates that the RSI14 has increased by 5 or mo
 Another common use for this would be TEMA7CHANGE > 0 meaning the triple exponential moving average is increasing.
 * cross_up or cross_down : example EMA7 cross_up EMA14
 
+condition groups must each be wrapped in square brackets [] and comma seperated, each condition inside must be wrapped in quotes and comma separated.
+
+the names of the groups don't matter, I used 1,2,3,4 for readability but you can name them as you like
+
 ***
 
 
