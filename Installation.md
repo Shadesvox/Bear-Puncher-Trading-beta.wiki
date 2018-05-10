@@ -64,25 +64,7 @@ sudo wget [URL to our repo]
 
 ```
 
-After running all the above commands you'll want to open config.ini with your favorite text editor. I personally use vi - 
-
-```
-vi config.ini
-```
-
-The file will look this this:
-
-![Config.ini](https://i.imgur.com/Pq4JDkc.png)
-
-Set 'market' to either ETH or BTC.
-
-Set 'pt_Port' to the same port your ProfitTrailer is on. This is 8081 by default and can be found in application.properties as well.
-
-Set pt_license to your ProfitTrailer license key. It is also found in application.properties.
-
-Save the file.
-
-The settings for config.ini trading values are outlined in the 'Trading Configuration' section.
+After running all the above commands your bot will be ready to setup and start! Please read [] next
 
 
 #### Windows
@@ -115,20 +97,5 @@ pip install python-binance
 
 ```
 
-Navigate to the location you unzipped Bearpuncer to and open config.ini with Notepad++ - if you don't have Notepad++ you can get it here: https://notepad-plus-plus.org/download/v7.5.6.html
-
-The file will look this this:
-
-![Config.ini](https://i.imgur.com/Pq4JDkc.png)
-
-Set 'market' to either ETH or BTC.
-
-Set 'pt_Port' to the same port your ProfitTrailer is on. This is 8081 by default and can be found in application.properties as well.
-
-Set pt_license to your ProfitTrailer license key. It is also found in application.properties.
-
-Save the file.
-
-The settings for config.ini trading values are outlined in the 'Trading Configuration' section.
-
+You should now be ready to setup your config and start the bot! Please continue reading []
 #### Mac OSX
