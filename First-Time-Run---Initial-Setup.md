@@ -17,7 +17,8 @@ Save the file.
 The settings for config.ini trading values are outlined in the 'Trading Configuration' section.
 
 ### Configuring your indicators / strategy if desired
-The bot comes with a default strategy we have developed and tested. It is a working and profitable strategy, but we highly encourage everyone to get creative and come up with their own. We are developers building a framework for traders - not professional traders ourselves.
+The bot comes with a default strategy we have developed and tested. It is a working and profitable strategy, but we highly encourage everyone to get creative and come up with their own. 
+**We are developers building a framework for strategies to be developed on - we are not professional traders ourselves.**
 
 See full details on setting up your own indicators here:
 
