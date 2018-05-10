@@ -105,7 +105,7 @@ interval = Candle length in minutes, any round number greater than 1
 
 candle_history_time = "7 days ago UTC" (you only need to change this is you want to use longer candle intervals,  such as multiple day moving averages)
 
-max_pairs = 10
+max_pairs = max number of pairs to trade (BNB is included so you'll want to add 1 to whatever number you want)
 
 min_24h_change = the lowest a coin can drop over 24h and still buy (-10 means don't buy if its dropped more than 10% in a day)
 
