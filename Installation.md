@@ -4,6 +4,7 @@ Bearpunch Trader is a buy addon for the popular ProfitTrailer bot.
 ## Automatic Installation
 If you're running Ubuntu, Windows, or Mac OSX you can simply use our installation script to automatically set everything up for you. You will however need the following information during the install:
 
+* Your Bearpuncher license
 * Your ProfitTrailer license (example: 1ba44ef1f2a66ce4d00582f4139bc1e4)
 * Your trading enabled API key and API secret
 
@@ -51,8 +52,8 @@ After running all the above commands you'll want to open config.ini with your fa
 vi config.ini
 ```
 
-In the file enter your API key after 'pubkey = ' and API Secret after 'privkey = '
-These keys MUST be enabled for trading. They should be the same keys you find in the ProfitTrailer application.properties file under trading_api_key and trading_api_secret.
+The file will look this this:
+![Config.ini](https://imgur.com/a/NGn5NuB)
 
 Set 'market' to either ETH or BTC.
 
