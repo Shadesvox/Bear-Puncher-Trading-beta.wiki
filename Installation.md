@@ -46,9 +46,10 @@ sudo -H pip3 install Ta-LIB
 
 sudo -H pip3 install python-binance
 
+cd [our repo folder name]
+
 sudo wget [URL to our repo]
 
-cd [our repo folder name]
 ```
 
 After running all the above commands you'll want to open config.ini with your favorite text editor. I personally use vi - 
