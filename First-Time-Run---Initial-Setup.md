@@ -37,7 +37,6 @@ In command prompt or terminal and then type -
 ```
 python bearpuncher.pyz
 ```
-#Note - if you use this method you MUST leave the command prompt window open or the bot will close.
-
+Note - if you run it with python rather than pm2 you must leave the command prompt window open.
 
 You should see the bot start up! That's it!
