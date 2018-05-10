@@ -24,10 +24,10 @@ _#Note - if the above doesn't work you may need to run 'sudo chmod +x setuplite.
 
 # **Once installed please read [Configuring and Running the Bot](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/First-Time-Run---Initial-Setup)**
 
-### Manual Installation
+# Manual Installation
 If you run an unsupported Linux distribution or would rather manually install you will need to download BPT from [download zip file].
 
-#### Linux
+## Linux
 We assume you already have all ProfitTrailer dependencies installed! If you do not please navigate to the PT wiki and install it first.
 
 In Terminal run the following commands in the order listed-
@@ -70,7 +70,7 @@ Once installed please read [https://github.com/Alkurand/Bear-Puncher-Trading-bet
 
 
 
-#### Windows
+## Windows
 Download the Bearpuncher zip file here:
 [link]
 
@@ -100,6 +100,6 @@ pip install python-binance
 
 ```
 
-Once installed please read [https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/First-Time-Run---Initial-Setup](Configuring and Running the Bot) next
+### Once installed please read [Configuring and Running the Bot](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/First-Time-Run---Initial-Setup)
 
-#### Mac OSX
+## Mac OSX
