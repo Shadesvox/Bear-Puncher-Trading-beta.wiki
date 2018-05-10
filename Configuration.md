@@ -51,6 +51,8 @@ There are 3 types of conditions currently available
 
 Example: `MFI24 < 35`
 
+note: price can be used in the conditionals, such as in `EMA14 < price`
+
 
 * CHANGE; generally used for things like RSI reversions, this is denoted as [indicator][timeperiod]CHANGE > [value]
 
