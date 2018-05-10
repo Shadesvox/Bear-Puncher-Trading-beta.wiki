@@ -19,6 +19,10 @@ We assume you already have all ProfitTrailer dependencies installed! If you do n
 In Terminal run the following commands in the order listed-
 
 ```bash
+sudo mkdir /var/opt/Bearpuncher
+
+cd /var/opt/Bearpuncher
+
 sudo wget http://prdownloads.sourceforge.net/ta-lib/ta-lib-0.4.0-src.tar.gz
 
 tar -zxvf ta-lib-0.4.0-src.tar.gz
