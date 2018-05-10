@@ -46,7 +46,12 @@ in the indicators section you declare any indicators you would like to use in co
 
 ## "conditions"
 There are 3 types of conditions currently available
-* simple greater than or less than, denoted as [indicator][timeperiod] < [value] (MFI24 < 35)
+* simple greater than or less than, denoted as [indicator][timeperiod] < [value] 
+
+
+Example: MFI24 < 35
+
+
 * CHANGE; generally used for things like RSI reversions, this is denoted as [indicator][timeperiod]CHANGE > [value]
 
 
