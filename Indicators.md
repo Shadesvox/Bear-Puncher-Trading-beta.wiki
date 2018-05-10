@@ -1,6 +1,6 @@
-Abbreviation | Description | Details
+Abbreviation | Description | Documentation
 ------------ | ------------- | -------------
-AD | Chaikin A/D Line | http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:accumulation_distribution_line
+AD | Chaikin A/D Line | [Docs](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:accumulation_distribution_line)
 ADOSC | Chaikin A/D Oscillator | https://www.investopedia.com/terms/c/chaikinoscillator.asp
 ADX | Average Directional Movement Index | https://www.investopedia.com/terms/a/adx.asp
 ADXR | Average Directional Movement Index Rating | https://www.investopedia.com/terms/a/adx.asp
