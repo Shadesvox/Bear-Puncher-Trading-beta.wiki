@@ -57,7 +57,7 @@ note: price can be used in the conditionals, such as in `EMA14 < price`
 * CHANGE; generally used for things like RSI reversions, this is denoted as [indicator][timeperiod]CHANGE > [value]
 
 
-example: RSI14CHANGE > 5, this indicates that the RSI14 has increased by 5 or more between the current candle and the lookback period
+example: `RSI14CHANGE > 5`, this indicates that the RSI14 has increased by 5 or more between the current candle and the lookback period
 Another common use for this would be TEMA7CHANGE > 0 meaning the triple exponential moving average is increasing.
 * cross_up or cross_down : example `EMA7 cross_up EMA14`
 
