@@ -12,13 +12,14 @@ You can download Bearpuncher here:
 
 In order to setup simply run the appropriate installer in /Installers/
 
-Windows: Right-Click setup.exe and 'Run As Administrator'
+**Windows: **
+Right-Click setup.exe and 'Run As Administrator'
 
-Linux: 
+**Linux: **
 ```
 sudo bash setuplite.sh
 ```
-#Note - if the above doesn't work you may need to run 'sudo chmod +x setuplite.sh'
+_#Note - if the above doesn't work you may need to run 'sudo chmod +x setuplite.sh'_
 
 ### Manual Installation
 If you run an unsupported Linux distribution or would rather manually install you will need to download BPT from [download zip file].
