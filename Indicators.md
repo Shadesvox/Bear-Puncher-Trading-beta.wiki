@@ -1,12 +1,12 @@
 Abbreviation | Description | Documentation
 ------------ | ------------- | -------------
 AD | Chaikin A/D Line | [Docs](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:accumulation_distribution_line)
-ADOSC | Chaikin A/D Oscillator | [Docs](https://www.investopedia.com/terms/c/chaikinoscillator.asp))
+ADOSC | Chaikin A/D Oscillator | [Docs](https://www.investopedia.com/terms/c/chaikinoscillator.asp)
 ADX | Average Directional Movement Index | [Docs](https://www.investopedia.com/terms/a/adx.asp)
 ADXR | Average Directional Movement Index Rating | [Docs](https://www.investopedia.com/terms/a/adx.asp)
-APO | Absolute Price Oscillator | [Docs](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/apo
-AROON | Aroon | [Docs](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/aroon-indicator
-AROONOSC | Aroon Oscillator | [Docs](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/aroon-indicator
+APO | Absolute Price Oscillator | [Docs](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/apo)
+AROON | Aroon | [Docs](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/aroon-indicator)
+AROONOSC | Aroon Oscillator | [Docs](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/aroon-indicator)
 ATR | Average True Range | [Docs](https://www.investopedia.com/terms/a/atr.asp)
 AVGPRICE | Average Price | [Docs](https://www.investopedia.com/terms/a/averageprice.asp)
 BBANDS | Bollinger Bands | [Docs](https://www.investopedia.com/terms/b/bollingerbands.asp)
@@ -24,15 +24,15 @@ CDLABANDONEDBABY | Abandoned Baby | [Docs](https://www.investopedia.com/terms/b/
 CDLADVANCEBLOCK | Advance Block | [Docs](https://www.investopedia.com/terms/a/advance-block.asp)
 CDLBELTHOLD | Belt-hold | [Docs](https://www.investopedia.com/terms/b/bullishbelthold.asp)
 CDLBREAKAWAY | Breakaway | [Docs](https://www.investopedia.com/terms/b/breakawaygap.asp)
-CDLCLOSINGMARUBOZU | Closing Marubozu | [Docs](https://www.candlescanner.com/candlestick-patterns/closing-black-marubozu/
-CDLCONCEALBABYSWALL | Concealing Baby Swallow | [Docs](https://www.candlescanner.com/candlestick-patterns/concealing-baby-swallow/
+CDLCLOSINGMARUBOZU | Closing Marubozu | [Docs](https://www.candlescanner.com/candlestick-patterns/closing-black-marubozu/)
+CDLCONCEALBABYSWALL | Concealing Baby Swallow | [Docs](https://www.candlescanner.com/candlestick-patterns/concealing-baby-swallow/)
 CDLCOUNTERATTACK | Counterattack | [Docs](https://www.investopedia.com/terms/c/counterattack.asp)
 CDLDARKCLOUDCOVER | Dark Cloud Cover | [Docs](https://www.investopedia.com/terms/d/darkcloud.asp)
 CDLDOJI | Doji | [Docs](https://www.investopedia.com/terms/d/doji.asp)
-CDLDOJISTAR | Doji Star | [Docs](https://www.candlesticker.com/Pattern.asp)x?lang=en&Pattern=2106
+CDLDOJISTAR | Doji Star | [Docs](https://www.candlesticker.com/Pattern.asp)x?lang=en&Pattern=2106)
 CDLDRAGONFLYDOJI | Dragonfly Doji | [Docs](https://www.investopedia.com/terms/d/dragonfly-doji.asp)
 CDLENGULFING | Engulfing Pattern | [Docs](https://www.investopedia.com/terms/b/bullishengulfingpattern.asp)
-CDLEVENINGDOJISTAR | Evening Doji Star | [Docs](https://www.candlesticker.com/Pattern.asp)x?lang=en&Pattern=3202
+CDLEVENINGDOJISTAR | Evening Doji Star | [Docs](https://www.candlesticker.com/Pattern.asp)x?lang=en&Pattern=3202)
 CDLEVENINGSTAR | Evening Star | [Docs](https://www.investopedia.com/terms/e/eveningstar.asp)
 CDLGAPSIDESIDEWHITE | Up/Down-gap side-by-side white lines | [Docs](https://www.investopedia.com/terms/u/updown-gap-sidebyside-white-lines.asp)
 CDLGRAVESTONEDOJI | Gravestone Doji | [Docs](https://www.investopedia.com/terms/g/gravestone-doji.asp)
@@ -40,19 +40,19 @@ CDLHAMMER | Hammer | [Docs](https://www.investopedia.com/terms/h/hammer.asp)
 CDLHANGINGMAN | Hanging Man | [Docs](https://www.investopedia.com/terms/h/hangingman.asp)
 CDLHARAMI | Harami Pattern | 
 CDLHARAMICROSS | Harami Cross Pattern | [Docs](https://www.investopedia.com/terms/h/haramicross.asp)
-CDLHIGHWAVE | High-Wave Candle | [Docs](http://www.investinganswers.com/financial-dictionary/technical-analysis/high-wave-candlestick-991
+CDLHIGHWAVE | High-Wave Candle | [Docs](http://www.investinganswers.com/financial-dictionary/technical-analysis/high-wave-candlestick-991)
 CDLHIKKAKE | Hikkake Pattern | [Docs](https://www.investopedia.com/terms/h/hikkakepattern.asp)
 CDLHIKKAKEMOD | Modified Hikkake Pattern | [Docs](https://www.investopedia.com/terms/m/modified-hikkake-pattern.asp)
 CDLHOMINGPIGEON | Homing Pigeon | [Docs](https://www.investopedia.com/terms/b/bullishhomingpigeon.asp)
-CDLIDENTICAL3CROWS | Identical Three Crows | [Docs](https://www.candlescanner.com/candlestick-patterns/identical-three-crows/
-CDLINNECK | In-Neck Pattern | [Docs](https://www.investopedia.com/terms/n/neck-pattern.asp)-0
-CDLINVERTEDHAMMER | Inverted Hammer | [Docs](https://hitandruncandlesticks.com/inverted-hammer-candlestick-pattern/
-CDLKICKING | Kicking | [Docs](https://hitandruncandlesticks.com/bullish-kicker-candlestick-pattern/
+CDLIDENTICAL3CROWS | Identical Three Crows | [Docs](https://www.candlescanner.com/candlestick-patterns/identical-three-crows/)
+CDLINNECK | In-Neck Pattern | [Docs](https://www.investopedia.com/terms/n/neck-pattern.asp-0)
+CDLINVERTEDHAMMER | Inverted Hammer | [Docs](https://hitandruncandlesticks.com/inverted-hammer-candlestick-pattern/)
+CDLKICKING | Kicking | [Docs](https://hitandruncandlesticks.com/bullish-kicker-candlestick-pattern/)
 CDLKICKINGBYLENGTH | Kicking - Bull/Bear determined by the longer marubozu
 CDLLADDERBOTTOM | Ladder Bottom | [Docs](https://www.investopedia.com/terms/l/ladder-bottom.asp)
 CDLLONGLEGGEDOJI | Long Legged Doji | [Docs](https://www.investopedia.com/terms/l/long-legged-doji.asp)
-CDLLONGLINE | Long Line Candle | [Docs](https://www.candlescanner.com/candlestick-patterns/long-and-short-lines/
-CDLMARUBOZU | Marubozu | [Docs](https://hitandruncandlesticks.com/marubozu-candlestick-pattern/
+CDLLONGLINE | Long Line Candle | [Docs](https://www.candlescanner.com/candlestick-patterns/long-and-short-lines/)
+CDLMARUBOZU | Marubozu | [Docs](https://hitandruncandlesticks.com/marubozu-candlestick-pattern/)
 CDLMATCHINGLOW | Matching Low | [Docs](https://www.investopedia.com/terms/m/matching-low.asp)
 CDLMATHOLD | Mat Hold | [Docs](https://www.investopedia.com/terms/m/mat-hold-pattern.asp)
 CDLMORNINGDOJISTAR | Morning Doji Star | 
@@ -61,13 +61,13 @@ CDLONNECK | On-Neck Pattern | [Docs](https://www.investopedia.com/terms/n/neck-p
 CDLPIERCING | Piercing Pattern | [Docs](https://www.investopedia.com/terms/piercing-pattern.asp)
 CDLRICKSHAWMAN | Rickshaw Man | [Docs](https://www.investopedia.com/terms/r/rickshaw-man.asp)
 CDLRISEFALL3METHODS | Rising/Falling Three Methods | [Docs](https://www.investopedia.com/terms/r/rising-three-methods.asp)
-CDLSEPARATINGLINES | Separating Lines | [Docs](https://hitandruncandlesticks.com/bullish-separating-lines-pattern/
+CDLSEPARATINGLINES | Separating Lines | [Docs](https://hitandruncandlesticks.com/bullish-separating-lines-pattern/)
 CDLSHOOTINGSTAR | Shooting Star | [Docs](https://www.investopedia.com/terms/s/shootingstar.asp)
-CDLSHORTLINE | Short Line Candle | [Docs](https://www.candlescanner.com/candlestick-patterns/long-and-short-lines/
+CDLSHORTLINE | Short Line Candle | [Docs](https://www.candlescanner.com/candlestick-patterns/long-and-short-lines/)
 CDLSPINNINGTOP | Spinning Top | [Docs](https://www.investopedia.com/terms/s/spinning-top.asp)
 CDLSTALLEDPATTERN | Stalled Pattern | [Docs](https://www.investopedia.com/terms/s/stalled-pattern.asp)
 CDLSTICKSANDWICH | Stick Sandwich | [Docs](https://www.investopedia.com/terms/s/stick-sanwich.asp)
-CDLTAKURI | Takuri (Dragonfly Doji with very long lower shadow) | [Docs](https://www.candlescanner.com/candlestick-patterns/takuri-line/
+CDLTAKURI | Takuri (Dragonfly Doji with very long lower shadow) | [Docs](https://www.candlescanner.com/candlestick-patterns/takuri-line/)
 CDLTASUKIGAP | Tasuki Gap | [Docs](https://www.investopedia.com/terms/u/upside-tasuki-gap.asp)
 CDLTHRUSTING | Thrusting Pattern | [Docs](https://www.investopedia.com/terms/t/thrusting-pattern.asp)
 CDLTRISTAR | Tristar Pattern | [Docs](https://www.investopedia.com/terms/t/tri-star.asp)
@@ -85,8 +85,8 @@ HT_PHASOR | Hilbert Transform - Phasor Components
 HT_SINE | Hilbert Transform - Sinewave
 HT_TRENDLINE | Hilbert Transform - Instantaneous Trendline
 HT_TRENDMODE | Hilbert Transform - Trend vs Cycle Mode
-KAMA | Kaufman Adaptive Moving Average | [Docs](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:kaufman_s_adaptive_moving_average
-LINEARREG | Linear Regression | [Docs](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/linear-regression
+KAMA | Kaufman Adaptive Moving Average | [Docs](http://stockcharts.com/school/doku.php?id=chart_school:technical_indicators:kaufman_s_adaptive_moving_average)
+LINEARREG | Linear Regression | [Docs](https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/linear-regression)
 LINEARREG_ANGLE | Linear Regression Angle
 LINEARREG_INTERCEPT | Linear Regression Intercept
 LINEARREG_SLOPE | Linear Regression Slope
@@ -126,7 +126,7 @@ STOCHRSI | Stochastic Relative Strength Index | [Docs](https://www.investopedia.
 SUM | Summation
 TEMA | Triple Exponential Moving Average | [Docs](https://www.investopedia.com/terms/t/triple-exponential-moving-average.asp)
 TRANGE | True Range
-TRIMA | Triangular Moving Average | [Docs](https://www.thebalance.com/triangular-moving-average-tma-description-and-uses-1031203
+TRIMA | Triangular Moving Average | [Docs](https://www.thebalance.com/triangular-moving-average-tma-description-and-uses-1031203)
 TRIX | 1 Day rate of change of a Triple Smooth EMA | [Docs](https://www.investopedia.com/articles/technical/02/092402.asp)
 TSF | Time Series Forecast | [Docs](https://www.investopedia.com/terms/t/timeseries.asp)
 TYPPRICE | Typical Price
