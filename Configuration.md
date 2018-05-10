@@ -99,7 +99,9 @@ buy_value: this is the amount in the base asset (eth/btc) to buy
 
 trailing_value_buy: how long the bot will trail, 0.001 is equal to 0.1%
 
-candle_history_time = "7 days ago UTC"
+interval = Candle length in minutes, any round number greater than 1
+
+candle_history_time = "7 days ago UTC" (you only need to change this is you want to use longer candle intervals,  such as multiple day moving averages)
 
 max_pairs = 10
 
