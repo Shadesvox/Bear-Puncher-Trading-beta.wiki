@@ -29,10 +29,10 @@ CDLCONCEALBABYSWALL | Concealing Baby Swallow | [Docs](https://www.candlescanner
 CDLCOUNTERATTACK | Counterattack | [Docs](https://www.investopedia.com/terms/c/counterattack.asp)
 CDLDARKCLOUDCOVER | Dark Cloud Cover | [Docs](https://www.investopedia.com/terms/d/darkcloud.asp)
 CDLDOJI | Doji | [Docs](https://www.investopedia.com/terms/d/doji.asp)
-CDLDOJISTAR | Doji Star | [Docs](https://www.candlesticker.com/Pattern.asp)x?lang=en&Pattern=2106)
+CDLDOJISTAR | Doji Star | [Docs](https://www.candlesticker.com/Pattern.aspx?lang=en&Pattern=2106)
 CDLDRAGONFLYDOJI | Dragonfly Doji | [Docs](https://www.investopedia.com/terms/d/dragonfly-doji.asp)
 CDLENGULFING | Engulfing Pattern | [Docs](https://www.investopedia.com/terms/b/bullishengulfingpattern.asp)
-CDLEVENINGDOJISTAR | Evening Doji Star | [Docs](https://www.candlesticker.com/Pattern.asp)x?lang=en&Pattern=3202)
+CDLEVENINGDOJISTAR | Evening Doji Star | [Docs](https://www.candlesticker.com/Pattern.aspx?lang=en&Pattern=3202)
 CDLEVENINGSTAR | Evening Star | [Docs](https://www.investopedia.com/terms/e/eveningstar.asp)
 CDLGAPSIDESIDEWHITE | Up/Down-gap side-by-side white lines | [Docs](https://www.investopedia.com/terms/u/updown-gap-sidebyside-white-lines.asp)
 CDLGRAVESTONEDOJI | Gravestone Doji | [Docs](https://www.investopedia.com/terms/g/gravestone-doji.asp)
@@ -134,5 +134,5 @@ ULTOSC | Ultimate Oscillator | [Docs](https://www.investopedia.com/terms/u/ultim
 VAR | Variance | [Docs](https://www.investopedia.com/terms/v/variance.asp)
 WCLPRICE | Weighted Close Price
 WILLR | Williams' %R | [Docs](https://www.investopedia.com/terms/w/williamsr.asp)
-WMA | Weight Moving Average | [Docs](https://www.thebalance.com/simple-exponential-and-weighted-moving-averages-1031196
+WMA | Weight Moving Average | [Docs](https://www.thebalance.com/simple-exponential-and-weighted-moving-averages-1031196)
 
