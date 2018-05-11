@@ -9,6 +9,7 @@ If you're running Ubuntu, Windows, or Mac OSX you can simply use our installatio
 * Your trading enabled API key and API secret
 
 You can download Bearpuncher here:
+https://github.com/Alkurand/Bear-Puncher-Trading-beta/releases/tag/v0.1
 
 In order to setup simply run the appropriate installer in /Installers/
 
