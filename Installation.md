@@ -60,7 +60,6 @@ sudo -H pip3 install Ta-LIB
 
 sudo -H pip3 install python-binance
 
-cd [our repo folder name]
 
 sudo wget [URL to our repo]
 
