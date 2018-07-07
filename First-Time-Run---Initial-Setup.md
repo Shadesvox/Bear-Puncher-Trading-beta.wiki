@@ -4,11 +4,11 @@ The first thing to do is edit keys.ini and add your own license key/API key info
 
 In keys.ini you will see 3 different things you need to set. 
 
-exchange_public_key (The public part of the Exchange API key)
+* exchange_public_key (The public part of the Exchange API key)
 
-exchange_private_key (The private/secret part of the Exchange API key)
+* exchange_private_key (The private/secret part of the Exchange API key)
 
-license (Your Bearpuncher license key)
+* license (Your Bearpuncher license key)
 
 ### Configuring your indicators / strategy if desired
 The bot comes with a default strategy we have developed and tested. It is a working and profitable strategy, but we highly encourage everyone to get creative and come up with their own. 
