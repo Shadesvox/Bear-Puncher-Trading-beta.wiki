@@ -1,6 +1,8 @@
 # indicators.json
 This file handles the majority of your buy conditions. It consists of 2 parts, "indicators" and "conditions"
 
+Documentation on all the possible indicators can be found here: 
+
 ## indicators:
 in the indicators section you declare any indicators you would like to use in conditions. there are 2 mandatory fields and 1 optional field.
 * "time_periods" : this represents how many candles the indicator is calculated over, this must be wrapped in square brackets and if you would like multiple time periods simply separate them with commas.  To use these values in the condition group below you just add the time period after the indicator name as demonstrated: MFI24 is the 24 candle money flow index.
