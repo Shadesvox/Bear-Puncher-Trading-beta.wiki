@@ -27,10 +27,13 @@ pm2 start pm2-bearpuncher.json
 OR
 
 Windows:
+```
 Double click to run 'main.exe'
+```
 
 Linux:
+````
 From inside your Bearpuncher folder run 
 './main'
-
+```
 You should see the bot start up! That's it!
