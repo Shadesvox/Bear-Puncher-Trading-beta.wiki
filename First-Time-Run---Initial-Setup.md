@@ -35,5 +35,5 @@ Linux:
 ````
 From inside your Bearpuncher folder run 
 './main'
-```
+
 You should see the bot start up! That's it!
