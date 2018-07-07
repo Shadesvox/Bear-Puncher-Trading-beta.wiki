@@ -24,13 +24,13 @@ You can either run Bearpuncher through pm2 with:
 ```
 pm2 start pm2-bearpuncher.json
 ```
+OR
 
-OR 
+Windows:
+Double click to run 'main.exe'
 
-In command prompt or terminal and then type - 
-```
-python bearpuncher.pyz
-```
-Note - if you run it with python rather than pm2 you must leave the command prompt window open.
+Linux:
+From inside your Bearpuncher folder run 
+'./main'
 
 You should see the bot start up! That's it!
