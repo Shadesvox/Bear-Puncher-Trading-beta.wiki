@@ -1,6 +1,6 @@
 ### Setting up your license keys
 
-Firs thing to do is edit keys.ini and add your own license key/API key info. If you're on Windows please make sure you use Notepad++ to open and edit keys.ini! Download here: https://notepad-plus-plus.org/download/v7.5.6.html
+The first thing to do is edit keys.ini and add your own license key/API key info. If you're on Windows please make sure you use Notepad++ to open and edit keys.ini! Download here: https://notepad-plus-plus.org/download/v7.5.6.html
 
 In keys.ini you will see 3 different things you need to set. 
 
