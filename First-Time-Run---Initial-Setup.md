@@ -1,20 +1,14 @@
 ### Setting up your license keys
 
-Before starting the bot up we'll want to edit config.ini to enter your license information and so forth. If you're on Windows please make sure you use Notepad++ to open and edit config.ini! Download here: https://notepad-plus-plus.org/download/v7.5.6.html
+Firs thing to do is edit keys.ini and add your own license key/API key info. If you're on Windows please make sure you use Notepad++ to open and edit keys.ini! Download here: https://notepad-plus-plus.org/download/v7.5.6.html
 
-The file will look this this:
+In keys.ini you will see 3 different things you need to set. 
 
-![Config.ini](https://i.imgur.com/Pq4JDkc.png)
+exchange_public_key (The public part of the Exchange API key)
 
-Set 'market' to either ETH or BTC.
+exchange_private_key (The private/secret part of the Exchange API key)
 
-Set 'pt_port' to the same port your ProfitTrailer is on. This is 8081 by default and can be found in application.properties as well.
-
-Set 'pt_license' to your ProfitTrailer license key. It is also found in application.properties.
-
-Save the file.
-
-The settings for config.ini trading values are outlined in the 'Trading Configuration' section.
+license (Your Bearpuncher license key)
 
 ### Configuring your indicators / strategy if desired
 The bot comes with a default strategy we have developed and tested. It is a working and profitable strategy, but we highly encourage everyone to get creative and come up with their own. 
