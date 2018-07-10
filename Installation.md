@@ -1,5 +1,5 @@
 # Welcome to Bearpuncher Trading!
-Bearpunch Trader is a buy addon for the popular ProfitTrailer bot.
+Bearpunch Trader is a simple, yet powerful automated trading bot.
 
 ## Automatic Installation
 If you're running Ubuntu, Windows, or Mac OSX you can simply use our installation script to automatically set everything up for you. You will however need the following information during the install:
