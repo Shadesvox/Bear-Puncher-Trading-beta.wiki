@@ -28,7 +28,7 @@ _#Note - if the above doesn't work you may need to run 'sudo chmod +x setuplite.
 If you run an unsupported Linux distribution or would rather manually install you will need to download BPT from [download zip file].
 
 ## Linux
-We assume you already have all ProfitTrailer dependencies installed! If you do not please navigate to the PT wiki and install it first.
+
 
 In Terminal run the following commands in the order listed-
 
