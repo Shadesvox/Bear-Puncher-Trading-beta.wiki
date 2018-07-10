@@ -31,3 +31,75 @@ How many days of candlestick data you want to populate. //Needs further from KYL
 ## Max_Pairs
 The max amount of trades you want to have open at any one time. If this is set to '10' then once 10 pairs are being held the bot will stop buying more new pairs, but WILL continue to DCA on currently held pairs.
 
+## Max_24H_Change
+This sets the maximum amount a coin can be up over the past 24H. Let's say it's set to '10'. This would mean if a pair is up over 10% in the past 24 hours the bot would not buy it.
+
+## Min_24h_Change
+This sets the maximum amount a coin can be down over the past 24H. Setting it to -10 would mean that if a pair is down more than 10% in 24 hours the bot would not buy it.
+
+## Max_1h_Base_Change
+Set this to disable buying if ETH/BTC/USDT (whichever you're using) is up over x% in the past hour.
+
+## Max_24h_Base_Change
+Set this to disable buying if ETH/BTC/USDT is up over x% in the past 24 hours.
+
+## Min_24h_Market_Change
+Set this to disable buying if the overall crypto market is down more than x% over the past 24 hours. Set this to a negative value (-1 for 1% down)
+
+## Sell_Value
+The percent profit to trigger a sell at.
+
+## Port
+The port you will access the bot on. If it's set to '5000' then you would navigate to your.server.ip:5000 in your web browser to access the bot.
+
+## Blacklist
+List of pairs you do not want the bot to trade. List the pairs separated by commas as seen here:
+Syntax: BNBETH, BNBUSDT, BCNETH, BCNBTC
+
+## Whitelist
+An alternative to blacklisting. If you'd rather trade only a few pairs simply add them to the whitelist and the bot will trade ONLY those pairs. Unless you're intending to whitelist make sure this is set to ALL.
+
+## Indicators
+The indicators you want to use in your trading strategy. See //INDICATORS for more information.
+
+## Max_Spread
+KYLE
+
+## Sales_Enabled
+Set to True to enable selling of pairs, or False to disable selling.
+
+## Sell_Only_Mode
+Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
+
+## Trading_Enabled
+Set to True to enable the bot, or False to disable it.
+
+## Default_DCA_Trigger
+This is negative percent at which the bot will double down. If it's set to '-3' then the bot will double down when a pair reaches -3%.
+
+## DCA_Enabled
+True to enable DCA, False to disable it.
+
+## Max_DCA_Level
+The max number of times you want the bot to double down. 
+
+## DCA_Timeout
+KYLE
+
+## Min_DCA_Balance
+The minimum balance at which the bot will continue to DCA. If your balance dips below this number the bot will stop DCA'ing.
+
+## Stop_Loss
+The negative percentage at which the bot will sell a pair to avoid further losses.
+
+## Buy_Condition
+KYLE
+
+## Buy_Condition_1
+KYLE
+
+## Log_Level
+TODO
+
+## Min_Coin_Age
+The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid buying coins right as they are listed.
