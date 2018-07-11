@@ -35,7 +35,7 @@ KYLE
 ### Log_Level
 >This can be set to Debug, Info, or Critical.
 
->Debug - Verbose logging. Set this if you want to see everything. **WARNING: This will result in a very large log file!**
+>Debug - Verbose logging. Set this if you want to see everything. **WARNING: _This will result in a very large log file!_**
 
 >Info- Logs market info, buy, sells, and possible buys/sells.
 
