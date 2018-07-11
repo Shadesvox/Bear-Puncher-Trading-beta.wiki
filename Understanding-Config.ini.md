@@ -81,7 +81,7 @@ KYLE
 ### Min_Coin_Age
 The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid buying coins right as they are listed.
 
-#Sell Settings
+# Sell Settings
 
 ### Sales_Enabled
 Set to True to enable selling of pairs, or False to disable selling.
