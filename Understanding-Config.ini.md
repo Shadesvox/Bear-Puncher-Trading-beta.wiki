@@ -2,7 +2,7 @@
 
 
 ### Market
-This setting determines what base asset you want to trade against. The options are BTC, ETH, and USDT.
+> This setting determines what base asset you want to trade against. The options are BTC, ETH, and USDT.
 
 ### Indicators
 The indicators you want to use in your trading strategy. See //INDICATORS for more information.
