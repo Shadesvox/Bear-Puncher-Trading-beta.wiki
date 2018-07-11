@@ -33,7 +33,14 @@ KYLE
 > The port you will access the bot on. If it's set to '5000' then you would navigate to your.server.ip:5000 in your web > browser to access the bot.
 
 ### Log_Level
-TODO
+This can be set to Debug, Info, or Critical.
+
+Debug - Verbose logging. Set this if you want to see everything. **WARNING: This will result in a very large log file!**
+
+Info- Logs market info, buy, sells, and possible buys/sells.
+
+Critical - Extremely minimal logging. Only errors that cause a crash will be logged.
+
 
 # Market Change Settings
 
