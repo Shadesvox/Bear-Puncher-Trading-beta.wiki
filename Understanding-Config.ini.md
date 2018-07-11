@@ -10,7 +10,7 @@ The indicators you want to use in your trading strategy. See //INDICATORS for mo
 ### Trading_Enabled
 Set to True to enable the bot, or False to disable it.
 
-## Sell_Only_Mode
+### Sell_Only_Mode
 Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
 
 ### Interval
