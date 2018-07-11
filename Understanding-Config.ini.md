@@ -8,29 +8,29 @@
 > The indicators you want to use in your trading strategy. See //INDICATORS for more information.
 
 ### Trading_Enabled
-Set to True to enable the bot, or False to disable it.
+> Set to True to enable the bot, or False to disable it.
 
 ### Sell_Only_Mode
-Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
+> Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
 
 ### Interval
 KYLE
 
 ### Max_Pairs
-The max amount of trades you want to have open at any one time. If this is set to '10' then once 10 pairs are being held the bot will stop buying more new pairs, but WILL continue to DCA on currently held pairs.
+> The max amount of trades you want to have open at any one time. If this is set to '10' then once 10 pairs are being held > the bot will stop buying more new pairs, but WILL continue to DCA on currently held pairs.
 
 ### Candle_History_Time
-How many days of candlestick data you want to populate. //Needs further from KYLE
+> How many days of candlestick data you want to populate. //Needs further from KYLE
 
 ### Blacklist
-List of pairs you do not want the bot to trade. List the pairs separated by commas as seen here:
-Syntax: BNBETH, BNBUSDT, BCNETH, BCNBTC
+> List of pairs you do not want the bot to trade. List the pairs separated by commas as seen here:
+> Syntax: BNBETH, BNBUSDT, BCNETH, BCNBTC
 
 ### Whitelist
-An alternative to blacklisting. If you'd rather trade only a few pairs simply add them to the whitelist and the bot will trade ONLY those pairs. Unless you're intending to whitelist make sure this is set to ALL.
+> An alternative to blacklisting. If you'd rather trade only a few pairs simply add them to the whitelist and the bot will > trade ONLY those pairs. Unless you're intending to whitelist make sure this is set to ALL.
 
 ### Port
-The port you will access the bot on. If it's set to '5000' then you would navigate to your.server.ip:5000 in your web browser to access the bot.
+> The port you will access the bot on. If it's set to '5000' then you would navigate to your.server.ip:5000 in your web > browser to access the bot.
 
 ### Log_Level
 TODO
