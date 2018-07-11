@@ -38,33 +38,33 @@ TODO
 # Market Change Settings
 
 ### Max_24H_Change
-This sets the maximum amount a coin can be up over the past 24H. Let's say it's set to '10'. This would mean if a pair is up over 10% in the past 24 hours the bot would not buy it.
+> This sets the maximum amount a coin can be up over the past 24H. Let's say it's set to '10'. This would mean if a pair > is up over 10% in the past 24 hours the bot would not buy it.
 
 ### Min_24h_Change
-This sets the maximum amount a coin can be down over the past 24H. Setting it to -10 would mean that if a pair is down more than 10% in 24 hours the bot would not buy it.
+> This sets the maximum amount a coin can be down over the past 24H. Setting it to -10 would mean that if a pair is down > more than 10% in 24 hours the bot would not buy it.
 
 ### Max_1h_Base_Change
-Set this to disable buying if ETH/BTC/USDT (whichever you're using) is up over x% in the past hour.
+> Set this to disable buying if ETH/BTC/USDT (whichever you're using) is up over x% in the past hour.
 
 ### Max_24h_Base_Change
-Set this to disable buying if ETH/BTC/USDT is up over x% in the past 24 hours.
+> Set this to disable buying if ETH/BTC/USDT is up over x% in the past 24 hours.
 
 ### Min_24h_Market_Change
-Set this to disable buying if the overall crypto market is down more than x% over the past 24 hours. Set this to a negative value (-1 for 1% down)
+> Set this to disable buying if the overall crypto market is down more than x% over the past 24 hours. Set this to a > negative value (-1 for 1% down)
 
 # Buy Settings
 
 ### Buy_Value
-This sets how much ETH/BTC/USDT you want to spend when initially purchasing a pair. 
+> This sets how much ETH/BTC/USDT you want to spend when initially purchasing a pair. 
 
 ### Min_Buy_Balance
-The bot will stop buying new pairs once this balance is reached. Setting this appropriately is important to make sure you have remaining balance to DCA with.
+> The bot will stop buying new pairs once this balance is reached. Setting this appropriately is important to make sure > you have remaining balance to DCA with.
 
 ### Min_Volume
-Sets a minimum 24 hour trade volume filter. Example: We set 'Min_Volume = 500' - the bot will now only buy pairs that have 500 or greater 24 hour trade volume, blacklisting anything with less than that.
+> Sets a minimum 24 hour trade volume filter. Example: We set 'Min_Volume = 500' - the bot will now only buy pairs that > have 500 or greater 24 hour trade volume, blacklisting anything with less than that.
 
 ### Min_Price
-Sets the minimum price per coin the bot will buy it. If it's set to 0.00000005 then it won't buy a coin that's 0.00000004 in price.
+> Sets the minimum price per coin the bot will buy it. If it's set to 0.00000005 then it won't buy a coin that's > 0.00000004 in price.
 
 ### Buy_Condition
 KYLE
@@ -79,37 +79,37 @@ KYLE
 KYLE
 
 ### Min_Coin_Age
-The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid buying coins right as they are listed.
+> The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid > buying coins right as they are listed.
 
 # Sell Settings
 
 ### Sales_Enabled
-Set to True to enable selling of pairs, or False to disable selling.
+> Set to True to enable selling of pairs, or False to disable selling.
 
 ### Sell_Value
-The percent profit to trigger a sell at.
+> The percent profit to trigger a sell at.
 
 ### Trailing_Sell_Value
 KYLE
 
 ### Stop_Loss
-The negative percentage at which the bot will sell a pair to avoid further losses.
+> The negative percentage at which the bot will sell a pair to avoid further losses.
 
 
 # DCA Settings
 
 ### DCA_Enabled
-True to enable DCA, False to disable it.
+> True to enable DCA, False to disable it.
 
 ### Default_DCA_Trigger
-This is negative percent at which the bot will double down. If it's set to '-3' then the bot will double down when a pair reaches -3%.
+> This is negative percent at which the bot will double down. If it's set to '-3' then the bot will double down when a > pair reaches -3%.
 
 ### Min_DCA_Balance
-The minimum balance at which the bot will continue to DCA. If your balance dips below this number the bot will stop DCA'ing.
+> The minimum balance at which the bot will continue to DCA. If your balance dips below this number the bot will stop > DCA'ing.
 
 
 ### Max_DCA_Level
-The max number of times you want the bot to double down. 
+> The max number of times you want the bot to double down. 
 
 ### DCA_Timeout
 KYLE
