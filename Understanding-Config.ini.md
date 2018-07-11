@@ -1,7 +1,7 @@
 # General Settings
 
 
-#### Market
+### Market
 This setting determines what base asset you want to trade against. The options are BTC, ETH, and USDT.
 
 ### Trading_Enabled
