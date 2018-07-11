@@ -13,7 +13,7 @@ KYLE
 ### Max_Pairs
 The max amount of trades you want to have open at any one time. If this is set to '10' then once 10 pairs are being held the bot will stop buying more new pairs, but WILL continue to DCA on currently held pairs.
 
-## Candle_History_Time
+### Candle_History_Time
 How many days of candlestick data you want to populate. //Needs further from KYLE
 
 ### Blacklist
