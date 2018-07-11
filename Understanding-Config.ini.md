@@ -4,8 +4,14 @@
 ### Market
 This setting determines what base asset you want to trade against. The options are BTC, ETH, and USDT.
 
+### Indicators
+The indicators you want to use in your trading strategy. See //INDICATORS for more information.
+
 ### Trading_Enabled
 Set to True to enable the bot, or False to disable it.
+
+## Sell_Only_Mode
+Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
 
 ### Interval
 KYLE
@@ -69,54 +75,48 @@ KYLE
 ### Trailing_Buy_Value
 KYLE
 
-## Min_Coin_Age
+### Max_Spread
+KYLE
+
+### Min_Coin_Age
 The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid buying coins right as they are listed.
 
+#Sell Settings
 
-## Trailing_Sell_Value
-KYLE
-
-
-## Dust_Value
-KYLE
-
-
-
-
-
-## Sell_Value
-The percent profit to trigger a sell at.
-
-## Indicators
-The indicators you want to use in your trading strategy. See //INDICATORS for more information.
-
-## Max_Spread
-KYLE
-
-## Sales_Enabled
+### Sales_Enabled
 Set to True to enable selling of pairs, or False to disable selling.
 
-## Sell_Only_Mode
-Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
+### Sell_Value
+The percent profit to trigger a sell at.
 
-## Default_DCA_Trigger
-This is negative percent at which the bot will double down. If it's set to '-3' then the bot will double down when a pair reaches -3%.
-
-## DCA_Enabled
-True to enable DCA, False to disable it.
-
-## Max_DCA_Level
-The max number of times you want the bot to double down. 
-
-## DCA_Timeout
+### Trailing_Sell_Value
 KYLE
 
-## Min_DCA_Balance
-The minimum balance at which the bot will continue to DCA. If your balance dips below this number the bot will stop DCA'ing.
-
-## Stop_Loss
+### Stop_Loss
 The negative percentage at which the bot will sell a pair to avoid further losses.
 
 
+# DCA Settings
+
+### DCA_Enabled
+True to enable DCA, False to disable it.
+
+### Default_DCA_Trigger
+This is negative percent at which the bot will double down. If it's set to '-3' then the bot will double down when a pair reaches -3%.
+
+### Min_DCA_Balance
+The minimum balance at which the bot will continue to DCA. If your balance dips below this number the bot will stop DCA'ing.
+
+
+### Max_DCA_Level
+The max number of times you want the bot to double down. 
+
+### DCA_Timeout
+KYLE
+
+
+
+### Dust_Value
+KYLE
 
 
