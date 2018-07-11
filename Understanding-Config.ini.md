@@ -119,7 +119,7 @@ KYLE
 > The max number of times you want the bot to double down. 
 
 ### DCA_Timeout
-KYLE
+> The amount of time in minutes the bot will wait before doubling down again, assuming the % trigger is met.
 
 
 
