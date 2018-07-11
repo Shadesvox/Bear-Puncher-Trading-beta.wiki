@@ -1,22 +1,22 @@
 # General Settings
 
 
-## Market
+### Market
 This setting determines what base asset you want to trade against. The options are BTC, ETH, and USDT.
 
-## Trading_Enabled
+### Trading_Enabled
 Set to True to enable the bot, or False to disable it.
 
-## Interval
+### Interval
 KYLE
 
-## Max_Pairs
+### Max_Pairs
 The max amount of trades you want to have open at any one time. If this is set to '10' then once 10 pairs are being held the bot will stop buying more new pairs, but WILL continue to DCA on currently held pairs.
 
-## Port
+### Port
 The port you will access the bot on. If it's set to '5000' then you would navigate to your.server.ip:5000 in your web browser to access the bot.
 
-## Log_Level
+### Log_Level
 TODO
 
 # Buy Settings
