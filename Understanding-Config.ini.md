@@ -19,10 +19,17 @@ The port you will access the bot on. If it's set to '5000' then you would naviga
 ### Log_Level
 TODO
 
+### Blacklist
+List of pairs you do not want the bot to trade. List the pairs separated by commas as seen here:
+Syntax: BNBETH, BNBUSDT, BCNETH, BCNBTC
+
+### Whitelist
+An alternative to blacklisting. If you'd rather trade only a few pairs simply add them to the whitelist and the bot will trade ONLY those pairs. Unless you're intending to whitelist make sure this is set to ALL.
+
 # Buy Settings
 
 
-## Buy_Value
+### Buy_Value
 This sets how much ETH/BTC/USDT you want to spend when initially purchasing a pair. 
 
 ## Min_Volume
@@ -40,8 +47,6 @@ KYLE
 ## Trailing_Sell_Value
 KYLE
 
-## Buy_Value
-This sets how much ETH/BTC/USDT you want to spend when initially purchasing a pair. 
 
 ## Dust_Value
 KYLE
@@ -66,13 +71,6 @@ Set this to disable buying if the overall crypto market is down more than x% ove
 
 ## Sell_Value
 The percent profit to trigger a sell at.
-
-## Blacklist
-List of pairs you do not want the bot to trade. List the pairs separated by commas as seen here:
-Syntax: BNBETH, BNBUSDT, BCNETH, BCNBTC
-
-## Whitelist
-An alternative to blacklisting. If you'd rather trade only a few pairs simply add them to the whitelist and the bot will trade ONLY those pairs. Unless you're intending to whitelist make sure this is set to ALL.
 
 ## Indicators
 The indicators you want to use in your trading strategy. See //INDICATORS for more information.
