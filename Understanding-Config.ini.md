@@ -66,10 +66,10 @@ Sets a minimum 24 hour trade volume filter. Example: We set 'Min_Volume = 500' -
 ### Min_Price
 Sets the minimum price per coin the bot will buy it. If it's set to 0.00000005 then it won't buy a coin that's 0.00000004 in price.
 
-## Buy_Condition
+### Buy_Condition
 KYLE
 
-## Buy_Condition_1
+### Buy_Condition_1
 KYLE
 
 ### Trailing_Buy_Value
