@@ -95,30 +95,3 @@ Some patterns have standard and inverted, like the hammer pattern below.
 `CDLHAMMER < 0` returns true for the inverted hammer pattern
 
 Note: for CDLpatterns use a time period of 0 and do not add the time period at the end of the indicator name.
-
-
-# Config.ini
-
-buy_value: this is the amount in the base asset (eth/btc) to buy
-
-trailing_value_buy: how long the bot will trail, 0.001 is equal to 0.1%
-
-interval = Candle length in minutes, any round number greater than 1
-
-candle_history_time = "7 days ago UTC" (you only need to change this is you want to use longer candle intervals,  such as multiple day moving averages)
-
-max_pairs = max number of pairs to trade (BNB is included so you'll want to add 1 to whatever number you want)
-
-min_24h_change = the lowest a coin can drop over 24h and still buy (-10 means don't buy if its dropped more than 10% in a day)
-
-max_24h_change = maximum 24h change (10 means don't buy if somethings up 10% today)
-
-max_1h_base_change = max percent change on base asset, 1 hour
-
-max_24h_base_change = max percent change on base asset, 24 hour
-
-Currently only works on the same machine as PT, this info is used to reset the DCA counter in Profit Trailer
-
-pt_port = 8081
-
-pt_license = profittrailer_license_here
