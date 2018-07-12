@@ -1,5 +1,4 @@
-# indicators.json
-This file handles the majority of your buy conditions. It consists of 2 parts, "indicators" and "conditions"
+# This article is deprecated, but leaving up temporarily as indicator information still relevant
 
 Documentation on all the possible indicators can be found here: [ Indicator Documentation](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Indicators)
 
