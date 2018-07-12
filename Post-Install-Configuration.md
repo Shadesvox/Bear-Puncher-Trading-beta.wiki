@@ -33,12 +33,12 @@ pm2 start pm2-bearpuncher.json
 ```
 OR
 
-Windows:
+#### Windows:
 ```
 Double click to run 'main.exe'
 ```
 
-Linux:
+#### Linux:
 From inside your Bearpuncher folder run 
 ```
 ./main
