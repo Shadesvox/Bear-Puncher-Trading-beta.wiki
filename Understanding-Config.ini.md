@@ -105,10 +105,13 @@ and then also use the second set of conditions
 (these same options will be applied to sell_conditions next update)
 
 ### Trailing_Buy_Value
-//TODO
+Trailing buy looks for a price bottom once your buy conditions are met then follows it up x %.
+example: your conditions are true, trailing_buy_value = .1, and the price on a pair has dropped to 1, the bot will now wait for the price to drop further, or buy at 1.1
+(will give a better definition of this tomorrow)
 
 ### Max_Spread
-//TODO
+spread is the % difference between the ask and the bid.
+a value of 1 will not buy if there is more than a 1% gap between ask and bid
 
 ### Min_Coin_Age
 > The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid > buying coins right as they are listed.
@@ -122,7 +125,7 @@ and then also use the second set of conditions
 > The percent profit to trigger a sell at.
 
 ### Trailing_Sell_Value
-//TODO
+//TODO will update tomorrow, works exactly like trailing buy but inversed
 
 ### Stop_Loss
 > The negative percentage at which the bot will sell a pair to avoid further losses.
