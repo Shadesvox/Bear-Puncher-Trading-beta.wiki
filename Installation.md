@@ -24,8 +24,6 @@ sudo bash setuplite.sh
 ```
 _#Note - if the above doesn't work you may need to run 'sudo chmod +x setuplite.sh'_
 
-### **Once installed please read [Configuring and Running the Bot](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/First-Time-Run---Initial-Setup)**
-
 # Manual Installation
 If you run an unsupported Linux distribution or would rather manually install you will need to download BPT from [download zip file].
 
