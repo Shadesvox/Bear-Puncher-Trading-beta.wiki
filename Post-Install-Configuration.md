@@ -1,4 +1,4 @@
-### Setting up your license keys
+### Setting up your license keys and password
 
 The first thing to do is edit keys.ini and add your own license key/API key info. If you're on Windows please make sure you use Notepad++ to open and edit keys.ini! Download here: https://notepad-plus-plus.org/download/v7.5.6.html
 
@@ -21,6 +21,9 @@ The bot comes with a default strategy we have developed and tested. It is a work
 See full details on setting up your own indicators here:
 [Configuring Indicators](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configuration)
 
+### Configuring your buy, sell, and DCA settings
+Head on over to [Configuring Indicators](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configuration)
+
 ### Starting your bot for the first time
 Open a command prompt and navigate to your Bearpuncher folder
 
@@ -39,5 +42,10 @@ Linux:
 ````
 From inside your Bearpuncher folder run 
 './main'
+
+If you get an error trying to run main you may need to change permissions like so:
+```
+sudo chmod +x main
+```
 
 You should see the bot start up! That's it!
