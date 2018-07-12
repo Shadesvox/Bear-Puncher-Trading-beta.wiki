@@ -14,8 +14,7 @@
 > Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
 
 ### Interval
-KYLE
-
+//TODO
 ### Max_Pairs
 > The max amount of trades you want to have open at any one time. If this is set to '10' then once 10 pairs are being held > the bot will stop buying more new pairs, but WILL continue to DCA on currently held pairs.
 
@@ -74,16 +73,16 @@ KYLE
 > Sets the minimum price per coin the bot will buy it. If it's set to 0.00000005 then it won't buy a coin that's > 0.00000004 in price.
 
 ### Buy_Condition
-KYLE
+//TODO
 
 ### Buy_Condition_1
-KYLE
+//TODO
 
 ### Trailing_Buy_Value
-KYLE
+//TODO
 
 ### Max_Spread
-KYLE
+//TODO
 
 ### Min_Coin_Age
 > The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid > buying coins right as they are listed.
@@ -97,7 +96,7 @@ KYLE
 > The percent profit to trigger a sell at.
 
 ### Trailing_Sell_Value
-KYLE
+//TODO
 
 ### Stop_Loss
 > The negative percentage at which the bot will sell a pair to avoid further losses.
@@ -124,6 +123,5 @@ KYLE
 
 
 ### Dust_Value
-KYLE
-
+//TODO
 
