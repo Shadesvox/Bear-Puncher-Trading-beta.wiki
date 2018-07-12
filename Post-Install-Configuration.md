@@ -19,10 +19,10 @@ The bot comes with a default strategy we have developed and tested. It is a work
 **We are developers building a framework for strategies to be developed on - we are not professional traders ourselves.**
 
 See full details on setting up your own indicators here:
-[Configuring Indicators](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configuration)
+[Strategy Setup](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Strategy-Setup)
 
 ### Configuring your buy, sell, and DCA settings
-Head on over to [Configuring Indicators](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configuration)
+Head on over to [Understanding Config.ini](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Understanding-Config.ini)
 
 ### Starting your bot for the first time
 Open a command prompt and navigate to your Bearpuncher folder
