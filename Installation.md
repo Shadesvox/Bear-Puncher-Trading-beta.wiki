@@ -11,13 +11,13 @@ You can download Bearpuncher here:
 https://github.com/Alkurand/Bear-Puncher-Trading-beta/releases/tag/v0.2.4
 
 **Windows:**
-```
+
 Extract the contents of the zip file to your preferred location.
 
 Head over to [Understanding Config.ini](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Understanding-Config.ini) to setup your buy/sell configurations.
 
 Head over to [Post Install Configuration](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Post-Install-Configuration) to setup your license keys and password.
-```
+
 **Linux:**
 ```
 sudo bash setuplite.sh
