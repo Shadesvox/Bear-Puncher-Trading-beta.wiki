@@ -77,7 +77,32 @@
 > Sets the minimum price per coin the bot will buy it. If it's set to 0.00000005 then it won't buy a coin that's > 0.00000004 in price.
 
 ### Buy_Condition
-//TODO
+BearPunchTrader works using 'condition groups', each condition group is defined by buy_condition = {condition}
+There are 2 general types of conditions, comparison operators and cross conditions
+A Comparison operator is structed as: (indicator) > (indicator or number)
+An example would be RSI < 40
+This would make the bot start looking for buys when the RSI value of a pair is below 40
+Now we can leave it at this or we can add more conditions to this 'condition group'
+For example one might use: 
+buy_condition = RSI < 40, RSI_CHANGE > 1
+This will look for buys when RSI is less than 40 AND the RSI change since the last candle (or n lookback candles) is greater than 1, this may indicate a 'reversion' of momentum.
+You can add as many conditions here as you'd like.
+Note: candlestick patterns are evaluated in this form, CDLDOJISTAR > 0 would indicate a DOJISTAR, and a CDLDOJISTAR < 0 would indicate an inverted DOJISTAR 
+
+The second type of condition is a cross condition, denoted as CROSS_UP or CROSS_DOWN, there's a lot of possibilities here.
+For example we could use
+buy_condition = RSI CROSS_UP 20 to buy when RSI crosses above 20
+You could also do 2 indicators, MA_12 CROSS UP MA_24
+now say we want more than one condition group.
+lets use the first example:
+buy_condition = RSI < 40, RSI_CHANGE > 1
+buy_condition_1 = RSI CROSS_UP 20
+This will look for buys when (RSI < 40 AND RSI_CHANGE > 1) OR (RSI CROSS_UP 20)
+note: this is not a recommendation simply an example.
+
+You can add as many condition groups as you'd like, the first one has to be just buy_condition and every one after that just needs a unique number or letter at the end buy_condition_N
+and then also use the second set of conditions 
+(these same options will be applied to sell_conditions next update)
 
 ### Trailing_Buy_Value
 //TODO
