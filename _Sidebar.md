@@ -1,2 +1,2 @@
 # Initial Setup
-[[Installtion]]
+[[Installation]]
