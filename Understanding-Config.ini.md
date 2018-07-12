@@ -14,7 +14,7 @@
 > Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
 
 ### Interval
-//TODO
+>> Default value of 1h for now, this will be documented further later.
 
 ### Dust_Value
 > This should be 0.019 if you're trading against ETH, or 0.0019 if you're trading against BTC.
@@ -77,9 +77,6 @@
 > Sets the minimum price per coin the bot will buy it. If it's set to 0.00000005 then it won't buy a coin that's > 0.00000004 in price.
 
 ### Buy_Condition
-//TODO
-
-### Buy_Condition_1
 //TODO
 
 ### Trailing_Buy_Value
