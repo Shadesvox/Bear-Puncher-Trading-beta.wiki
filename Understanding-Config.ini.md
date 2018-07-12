@@ -15,6 +15,10 @@
 
 ### Interval
 //TODO
+
+### Dust_Value
+> This should be 0.019 if you're trading against ETH, or 0.0019 if you're trading against BTC.
+
 ### Max_Pairs
 > The max amount of trades you want to have open at any one time. If this is set to '10' then once 10 pairs are being held > the bot will stop buying more new pairs, but WILL continue to DCA on currently held pairs.
 
@@ -119,9 +123,3 @@
 
 ### DCA_Timeout
 > The amount of time in minutes the bot will wait before doubling down again, assuming the % trigger is met.
-
-
-
-### Dust_Value
-//TODO
-
