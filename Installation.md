@@ -1,20 +1,22 @@
 # Welcome to Bearpuncher Trading!
 Bearpunch Trader is a simple, yet powerful automated trading bot.
 
-## Automatic Installation
-If you're running Ubuntu, Windows, or Mac OSX you can simply use our installation script to automatically set everything up for you. You will however need the following information during the install:
+## Installation
+Before we get started please make sure you have:
 
 * Your Bearpuncher license
 * Your trading enabled API key and API secret
 
 You can download Bearpuncher here:
-https://github.com/Alkurand/Bear-Puncher-Trading-beta/releases/tag/v0.1
-
-In order to setup simply run the appropriate installer in /Installers/
+https://github.com/Alkurand/Bear-Puncher-Trading-beta/releases/tag/v0.2.4
 
 **Windows:**
 ```
-Right-Click setup.exe and 'Run As Administrator'
+Extract the contents of the zip file to your preferred location.
+
+Head over to [Understanding Config.ini](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Understanding-Config.ini) to setup your buy/sell configurations.
+
+Head over to [Post Install Configuration](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Post-Install-Configuration) to setup your license keys and password.
 ```
 **Linux:**
 ```
@@ -52,17 +54,6 @@ make
 
 sudo make install
 
-sudo apt-get install python3-pip
-
-sudo -H pip3 install pandas
-
-sudo -H pip3 install Ta-LIB
-
-sudo -H pip3 install python-binance
-
-
-sudo wget [URL to our repo]
-
 ```
 
 ### **Once installed please read [Configuring and Running the Bot](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/First-Time-Run---Initial-Setup)**
@@ -84,21 +75,5 @@ https://www.python.org/ftp/python/3.6.5/python-3.6.5-amd64.exe
 
 **When installing Python make sure that you check the box to install 'pip'! **
 
-Open a command prompt-
-
-```
-cd C:\directory-where-you-extracted-bearpuncher-to
-cd Installers
-cd Windows
-
-pip install TA_Lib-0.4.17-cp36-cp36m-win-amd64.whl
-
-pip install pandas
-
-pip install python-binance
-
-```
 
 ### Once installed please read [Configuring and Running the Bot](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/First-Time-Run---Initial-Setup)
-
-## Mac OSX
