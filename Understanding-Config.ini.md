@@ -5,7 +5,7 @@
 > This setting determines what base asset you want to trade against. The options are BTC, ETH, and USDT.
 
 ### Indicators
-> The indicators you want to use in your trading strategy. See //INDICATORS for more information.
+> The indicators you want to use in your trading strategy. See [Strategy Setup](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Strategy-Setup) for more information.
 
 ### Trading_Enabled
 > Set to True to enable the bot, or False to disable it.
