@@ -2,13 +2,17 @@
 
 The first thing to do is edit keys.ini and add your own license key/API key info. If you're on Windows please make sure you use Notepad++ to open and edit keys.ini! Download here: https://notepad-plus-plus.org/download/v7.5.6.html
 
-In keys.ini you will see 3 different things you need to set. 
+In keys.ini you will see 5 different things you need to set. 
 
 * exchange_public_key (The public part of the Exchange API key)
 
 * exchange_private_key (The private/secret part of the Exchange API key)
 
 * license (Your Bearpuncher license key)
+
+* site_user (The username you want to use to login to the web interface)
+
+* site_pass (The password you wish to use to login to the web interface)
 
 ### Configuring your indicators / strategy if desired
 The bot comes with a default strategy we have developed and tested. It is a working and profitable strategy, but we highly encourage everyone to get creative and come up with their own. 
