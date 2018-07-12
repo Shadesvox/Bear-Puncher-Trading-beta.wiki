@@ -44,8 +44,7 @@ From inside your Bearpuncher folder run
 './main'
 
 If you get an error trying to run main you may need to change permissions like so:
-```
+
 sudo chmod +x main
-```
 
 You should see the bot start up! That's it!
