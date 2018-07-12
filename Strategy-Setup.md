@@ -1,5 +1,3 @@
-# This article is deprecated, but leaving up temporarily as indicator information still relevant
-
 Documentation on all the possible indicators can be found here: [ Indicator Documentation](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Indicators)
 
 ## indicators:
