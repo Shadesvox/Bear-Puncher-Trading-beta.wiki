@@ -50,7 +50,7 @@
 # Market Change Settings
 
 ### Max_24H_Change
-> This sets the maximum amount a coin can be up over the past 24H. Let's say it's set to '10'. This would mean if a pair > is up over 10% in the past 24 hours the bot would not buy it.
+> This sets the maximum amount a coin can be up over the past 24H. Let's say it's set to '10'. This would mean if a pair is up over 10% in the past 24 hours the bot would not buy it.
 
 ### Min_24h_Change
 > This sets the maximum amount a coin can be down over the past 24H. Setting it to -10 would mean that if a pair is down more than 10% in 24 hours the bot would not buy it.
@@ -62,7 +62,7 @@
 > Set this to disable buying if ETH/BTC/USDT is up over x% in the past 24 hours.
 
 ### Min_24h_Market_Change
-> Set this to disable buying if the overall crypto market is down more than x% over the past 24 hours. Set this to a > negative value (-1 for 1% down)
+> Set this to disable buying if the overall crypto market is down more than x% over the past 24 hours. Set this to a negative value (-1 for 1% down)
 
 # Buy Settings
 
