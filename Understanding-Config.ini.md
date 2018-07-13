@@ -14,7 +14,8 @@
 > Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
 
 ### Interval
-> Default value of 1h for now, this will be documented further later.
+> Interval defines how long each candle is, valid options are 1m, 5m, 15m, 30m, 1h, 2h, 4h, 1d, 1w
+> Note: for longer candle intervals you may need to increase candle history time, since with a 3d history you can't calculate a 20 day moving average
 
 ### Dust_Value
 > This should be 0.019 if you're trading against ETH, or 0.0019 if you're trading against BTC.
