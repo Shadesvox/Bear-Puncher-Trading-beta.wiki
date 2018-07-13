@@ -111,9 +111,9 @@ buy_condition_1 = RSI CROSS_UP 20
 >This will look for buys when (RSI < 40 AND RSI_CHANGE > 1) OR (RSI CROSS_UP 20)  
 >**This is not a strategy recommendation, it is simply an example.**
 
->You can add as many condition groups as you'd like, the first one has to be just buy_condition and every one after that >just needs a unique number or letter at the end like buy_condition_1
->and then also use the second set of conditions 
->(these same options will be applied to sell_conditions next update)
+>You can add as many condition groups as you'd like, the first one has to be just buy_condition and every one after that just needs a unique number or letter at the end like buy_condition_1
+and then also use the second set of conditions 
+(these same options will be applied to sell_conditions next update)
 
 ### Trailing_Value_Buy
 >Trailing buy looks for a price bottom once your buy conditions are met then follows it up x %.  
