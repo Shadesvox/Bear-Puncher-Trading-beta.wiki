@@ -107,17 +107,17 @@
 >buy_condition_1 = RSI CROSS_UP 20
 
 >This will look for buys when (RSI < 40 AND RSI_CHANGE > 1) OR (RSI CROSS_UP 20)
->note: this is not a recommendation simply an example.
+>**This is not a strategy recommendation, it is simply an example.**
 
 >You can add as many condition groups as you'd like, the first one has to be just buy_condition and every one after that >just needs a unique number or letter at the end buy_condition_N
 >and then also use the second set of conditions 
 >(these same options will be applied to sell_conditions next update)
 
 ### Trailing_Buy_Value
->Trailing buy looks for a price bottom once your buy conditions are met then follows it up x %.
->example: your conditions are true, trailing_buy_value = .1, and the price on a pair has dropped to 1, the bot will now >wait for the price to drop further, or buy at 1.1
+>Trailing buy looks for a price bottom once your buy conditions are met then follows it up x %.  
+>Example: All of your buy indicator conditions are true. You have trailing_buy_value = .1, and the price on a pair has >dropped to 1, the bot will now wait for the price to drop further until it starts coming back up by at least .1
 
->This setting also effects DCA. Let's assume your DCA trigger is -3 and your trailing buy is .25 for this example
+>This setting also effects DCA. Let's assume your DCA trigger is -3 and your trailing buy is .25 for this example  
 >Example: Pair dips to -3, the bot begins trailing. Pair drops to -4, still trailing. Pair comes up to -3.75 - trigger and trailing conditions have been met so the bot triggers a buy.
 
 ### Max_Spread
