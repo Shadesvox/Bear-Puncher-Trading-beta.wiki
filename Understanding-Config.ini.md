@@ -114,7 +114,7 @@
 >and then also use the second set of conditions 
 >(these same options will be applied to sell_conditions next update)
 
-### Trailing_Buy_Value
+### Trailing_Value_Buy
 >Trailing buy looks for a price bottom once your buy conditions are met then follows it up x %.  
 >Example: All of your buy indicator conditions are true. You have trailing_buy_value = .1, and the price on a pair has >dropped to 1, the bot will now wait for the price to drop further until it starts coming back up by at least .1
 
