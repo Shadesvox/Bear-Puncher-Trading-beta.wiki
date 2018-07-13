@@ -14,7 +14,7 @@
 > Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
 
 ### Interval
->> Default value of 1h for now, this will be documented further later.
+> Default value of 1h for now, this will be documented further later.
 
 ### Dust_Value
 > This should be 0.019 if you're trading against ETH, or 0.0019 if you're trading against BTC.
