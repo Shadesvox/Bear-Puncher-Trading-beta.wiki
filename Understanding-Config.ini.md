@@ -70,13 +70,13 @@
 > This sets how much ETH/BTC/USDT you want to spend when initially purchasing a pair. 
 
 ### Min_Buy_Balance
-> The bot will stop buying new pairs once this balance is reached. Setting this appropriately is important to make sure > you have remaining balance to DCA with.
+> The bot will stop buying new pairs once this balance is reached. Setting this appropriately is important to make sure you have remaining balance to DCA with.
 
 ### Min_Volume
-> Sets a minimum 24 hour trade volume filter. Example: We set 'Min_Volume = 500' - the bot will now only buy pairs that > have 500 or greater 24 hour trade volume, blacklisting anything with less than that.
+> Sets a minimum 24 hour trade volume filter. Example: We set 'Min_Volume = 500' - the bot will now only buy pairs that have 500 or greater 24 hour trade volume, blacklisting anything with less than that.
 
 ### Min_Price
-> Sets the minimum price per coin the bot will buy it. If it's set to 0.00000005 then it won't buy a coin that's > 0.00000004 in price.
+> Sets the minimum price per coin the bot will buy it. If it's set to 0.00000005 then it won't buy a coin that's 0.00000004 in price.
 
 ### Buy_Condition
 > BearPunchTrader works using 'condition groups', each condition group is defined by buy_condition = condition1, condition2, etc  
