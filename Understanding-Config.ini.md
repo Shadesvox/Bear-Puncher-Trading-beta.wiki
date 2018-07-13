@@ -32,7 +32,7 @@
 > Syntax: BNBETH, BNBUSDT, BCNETH, BCNBTC
 
 ### Whitelist
-> An alternative to blacklisting. If you'd rather trade only a few pairs simply add them to the whitelist and the bot will > trade ONLY those pairs. Unless you're intending to whitelist make sure this is set to ALL.
+> An alternative to blacklisting. If you'd rather trade only a few pairs simply add them to the whitelist and the bot will  trade ONLY those pairs. Unless you're intending to whitelist make sure this is set to ALL.
 
 ### Port
 > The port you will access the bot on. If it's set to '5000' then you would navigate to your.server.ip:5000 in your web browser to access the bot.
