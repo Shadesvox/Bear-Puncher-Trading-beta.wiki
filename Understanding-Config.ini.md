@@ -105,8 +105,8 @@ Note: candlestick patterns are evaluated in this form, CDLDOJISTAR > 0 would ind
 >Now say we want more than one condition group.  
 >Let's use the first example:  
 
->buy_condition = RSI < 40, RSI_CHANGE > 1
->buy_condition_1 = RSI CROSS_UP 20
+>buy_condition = RSI < 40, RSI_CHANGE > 1  
+buy_condition_1 = RSI CROSS_UP 20
 
 >This will look for buys when (RSI < 40 AND RSI_CHANGE > 1) OR (RSI CROSS_UP 20)  
 >**This is not a strategy recommendation, it is simply an example.**
