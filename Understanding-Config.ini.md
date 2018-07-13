@@ -139,7 +139,8 @@
 > The percent at which the bot will force a sell regardless of trailing. This is helpful for triggering a sell when something is pumped and then quickly dumped 5-10% by a single large sell preventing trailing from triggering until after that 5-10% sell.
 
 ### Trailing_Sell_Value
-> Will update tomorrow, works exactly like trailing buy but inversed
+>Trailing sell looks for a price top once your buy conditions are met then follows it down x %.  
+>Example: All of your sell indicator conditions are true (or just gain). You have trailing_buy_value = .1, and the price on a pair has >increased to 1, the bot will now wait for the price to increase further until it starts coming back down by at least .1
 
 ### Stop_Loss
 > The negative percentage at which the bot will sell a pair to avoid further losses.
