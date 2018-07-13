@@ -5,7 +5,8 @@
 > This setting determines what base asset you want to trade against. The options are BTC, ETH, and USDT.
 
 ### Indicators
-> The indicators you want to use in your trading strategy. See [Strategy Setup](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Strategy-Setup) for more information.
+> The indicators you want to use in your trading strategy.  
+> See [Strategy Setup](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Strategy-Setup) for more information.
 
 ### Trading_Enabled
 > Set to True to enable the bot, or False to disable it.
@@ -15,7 +16,7 @@
 
 ### Interval
 > Interval defines how long each candle is, valid options are 1m, 5m, 15m, 30m, 1h, 2h, 4h, 1d, 1w
-> Note: for longer candle intervals you may need to increase candle history time, since with a 3d history you can't calculate a 20 day moving average
+> Note: for longer candle intervals you may need to increase candle history time, since with a 3 day history you can't calculate a 20 day moving average
 
 ### Dust_Value
 > This should be 0.019 if you're trading against ETH, or 0.0019 if you're trading against BTC.
