@@ -117,10 +117,10 @@
 
 ### Trailing_Value_Buy
 >Trailing buy looks for a price bottom once your buy conditions are met then follows it up x %.  
->Example: All of your buy indicator conditions are true. You have trailing_buy_value = .1, and the price on a pair has >dropped to 1, the bot will now wait for the price to drop further until it starts coming back up by at least .1
+Example: All of your buy indicator conditions are true. You have trailing_buy_value = .1, and the price on a pair has dropped to 1, the bot will now wait for the price to drop further until it starts coming back up by at least .1
 
->This setting also affects DCA. Let's assume your DCA trigger is -3 and your trailing buy is .25 for this example  
->Example: Pair dips to -3, the bot begins trailing. Pair drops to -4, still trailing. Pair comes up to -3.75 - trigger and trailing conditions have been met so the bot triggers a buy.
+>This setting also affects DCA. Let's assume your DCA trigger is -3 and your trailing buy is .25 for this example    
+Example: Pair dips to -3, the bot begins trailing. Pair drops to -4, still trailing. Pair comes up to -3.75 - trigger and trailing conditions have been met so the bot triggers a buy.
 
 ### Max_Spread
 >Spread is the % difference between the ask and the bid.  
