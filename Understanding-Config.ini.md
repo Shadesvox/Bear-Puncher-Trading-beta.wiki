@@ -53,7 +53,7 @@
 > This sets the maximum amount a coin can be up over the past 24H. Let's say it's set to '10'. This would mean if a pair > is up over 10% in the past 24 hours the bot would not buy it.
 
 ### Min_24h_Change
-> This sets the maximum amount a coin can be down over the past 24H. Setting it to -10 would mean that if a pair is down > more than 10% in 24 hours the bot would not buy it.
+> This sets the maximum amount a coin can be down over the past 24H. Setting it to -10 would mean that if a pair is down more than 10% in 24 hours the bot would not buy it.
 
 ### Max_1h_Base_Change
 > Set this to disable buying if ETH/BTC/USDT (whichever you're using) is up over x% in the past hour.
