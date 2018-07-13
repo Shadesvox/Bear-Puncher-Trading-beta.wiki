@@ -79,7 +79,7 @@
 > Sets the minimum price per coin the bot will buy it. If it's set to 0.00000005 then it won't buy a coin that's > 0.00000004 in price.
 
 ### Buy_Condition
-> BearPunchTrader works using 'condition groups', each condition group is defined by buy_condition = condition1, condition2, etc
+> BearPunchTrader works using 'condition groups', each condition group is defined by buy_condition = condition1, condition2, etc  
 > There are 2 general types of conditions - comparison operators and cross conditions
 
 > A Comparison operator is structured as: Indicator - Operator - Number or Indicator
@@ -88,27 +88,27 @@
 > RSI < 24 would make the bot start looking for buys when the RSI value of a pair is below 40
 > Now we can leave it at this or we can add more conditions to this 'condition group'
 
->For example one might use: 
+>For example one might use:  
 >buy_condition = RSI < 40, RSI_CHANGE > 1
 
 > This will look for buys when RSI is less than 40 AND the RSI change since the last candle (or n lookback candles) is greater than 1, this may indicate a 'reversion' of momentum.
 
->You can add as many conditions here as you'd like.
+>You can add as many conditions here as you'd like.  
 >Note: candlestick patterns are evaluated in this form, CDLDOJISTAR > 0 would indicate a DOJISTAR, and a CDLDOJISTAR < 0 >would indicate an inverted DOJISTAR 
 
 >The second type of condition is a cross condition, denoted as CROSS_UP or CROSS_DOWN, there are many strategy possibilities here.
 
->For example we could use
+>For example we could use:  
 >buy_condition = RSI CROSS_UP 20 to buy when RSI crosses above 20
 >You could also do 2 indicators, MA_12 CROSS UP MA_24
 
->Now say we want more than one condition group.
->Let's use the first example:
+>Now say we want more than one condition group.  
+>Let's use the first example:  
 
 >buy_condition = RSI < 40, RSI_CHANGE > 1
 >buy_condition_1 = RSI CROSS_UP 20
 
->This will look for buys when (RSI < 40 AND RSI_CHANGE > 1) OR (RSI CROSS_UP 20)
+>This will look for buys when (RSI < 40 AND RSI_CHANGE > 1) OR (RSI CROSS_UP 20)  
 >**This is not a strategy recommendation, it is simply an example.**
 
 >You can add as many condition groups as you'd like, the first one has to be just buy_condition and every one after that >just needs a unique number or letter at the end like buy_condition_1
@@ -119,15 +119,15 @@
 >Trailing buy looks for a price bottom once your buy conditions are met then follows it up x %.  
 >Example: All of your buy indicator conditions are true. You have trailing_buy_value = .1, and the price on a pair has >dropped to 1, the bot will now wait for the price to drop further until it starts coming back up by at least .1
 
->This setting also effects DCA. Let's assume your DCA trigger is -3 and your trailing buy is .25 for this example  
+>This setting also affects DCA. Let's assume your DCA trigger is -3 and your trailing buy is .25 for this example  
 >Example: Pair dips to -3, the bot begins trailing. Pair drops to -4, still trailing. Pair comes up to -3.75 - trigger and trailing conditions have been met so the bot triggers a buy.
 
 ### Max_Spread
->Spread is the % difference between the ask and the bid.
->a value of 1 will not buy if there is more than a 1% gap between ask and bid
+>Spread is the % difference between the ask and the bid.  
+>A value of 1 will not buy if there is more than a 1% gap between ask and bid.
 
 ### Min_Coin_Age
-> The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid > >buying coins right as they are listed.
+> The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid >buying coins right as they are listed.
 
 # Sell Settings
 
