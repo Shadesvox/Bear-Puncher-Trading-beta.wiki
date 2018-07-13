@@ -124,10 +124,10 @@ Example: Pair dips to -3, the bot begins trailing. Pair drops to -4, still trail
 
 ### Max_Spread
 >Spread is the % difference between the ask and the bid.  
->A value of 1 will not buy if there is more than a 1% gap between ask and bid.
+A value of 1 will not buy if there is more than a 1% gap between ask and bid.
 
 ### Min_Coin_Age
-> The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid >buying coins right as they are listed.
+> The minimum number of days a coin must be listed on the Exchange before the bot will buy it. This is used to avoid buying coins right as they are listed.
 
 # Sell Settings
 
