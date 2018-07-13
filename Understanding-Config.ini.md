@@ -150,6 +150,9 @@
 ### DCA_Enabled
 > True to enable DCA, False to disable it.
 
+### DCA_buy_condition
+> This works the same as buy_condition.  If you don't want it to meet any conditions to DCA other than DCA trigger, delete this line.  Just like buy condition you can have as many groups as desired DCA_buy_condition, DCA_buy_condition_1, ... DCA_buy_condition_n
+
 ### Default_DCA_Trigger
 > This is negative percent at which the bot will double down. If it's set to '-3' then the bot will double down when a > pair reaches -3%.
 
