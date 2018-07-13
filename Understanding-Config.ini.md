@@ -132,6 +132,9 @@
 ### Sell_Value
 > The percent profit to trigger a sell at.
 
+### Max_Gain
+> The percent at which the bot will force a sell regardless of trailing. This is helpful for triggering a sell when something is pumped and then quickly dumped 5-10% by a single large sell preventing trailing from triggering until after that 5-10% sell.
+
 ### Trailing_Sell_Value
 > Will update tomorrow, works exactly like trailing buy but inversed
 
