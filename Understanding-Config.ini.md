@@ -85,11 +85,12 @@
 > A Comparison operator is structured as: Indicator - Operator - Number or Indicator
 > A syntax example would be RSI < 40 to indicate RSI less than 40. Another example would be MFI_24 for Money Flow Index over 24 hour period.
 
-> RSI < 24 would make the bot start looking for buys when the RSI value of a pair is below 40
+> RSI < 40 would make the bot start looking for buys when the RSI value of a pair is below 40
+> The example above is using a default RSI time period, to use a 12 period RSI you would enter `RSI_12 < 40`
 > Now we can leave it at this or we can add more conditions to this 'condition group'
 
 >For example one might use:  
->buy_condition = RSI < 40, RSI_CHANGE > 1
+>buy_condition = RSI_12 < 40, RSI_CHANGE > 1
 
 > This will look for buys when RSI is less than 40 AND the RSI change since the last candle (or n lookback candles) is greater than 1, this may indicate a 'reversion' of momentum.
 
