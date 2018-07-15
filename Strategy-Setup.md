@@ -2,7 +2,7 @@ Documentation on all the possible indicators can be found here: [ Indicator Docu
 
 ## indicators:
 in the indicators section you declare any indicators you would like to use in conditions. there are 2 mandatory fields and 1 optional field.
-* "time_periods" : this represents how many candles the indicator is calculated over, this must be wrapped in square brackets and if you would like multiple time periods simply separate them with commas.  To use these values in the condition group below you just add the time period after the indicator name as demonstrated: MFI24 is the 24 candle money flow index.
+* "time_periods" : this represents how many candles the indicator is calculated over, this must be wrapped in square brackets and if you would like multiple time periods simply separate them with commas.  To use these values in the condition group below you just add the time period after the indicator name as demonstrated: MFI_24 is the 24 candle money flow index.
 
 * "lookback" : this field indicates how many candles to look back for crossover and reversion strategies.  If you don't require a different value simply leave it as 1
 
@@ -11,20 +11,20 @@ in the indicators section you declare any indicators you would like to use in co
 
 ## "conditions"
 There are 3 types of conditions currently available
-* simple greater than or less than, denoted as `[indicator][timeperiod] < [value] `
+* simple greater than or less than, denoted as `[indicator]_[timeperiod] < [value] `
 
 
-Example: `MFI24 < 35`
+Example: `MFI_24 < 35`
 
-note: price can be used in the conditionals, such as in `EMA14 < price`
+note: price can be used in the conditionals, such as in `EMA_14 < price`
 
 
 * CHANGE; generally used for things like RSI reversions, this is denoted as [indicator][timeperiod]CHANGE > [value]
 
 
-example: `RSI14CHANGE > 5`, this indicates that the RSI14 has increased by 5 or more between the current candle and the lookback period
-Another common use for this would be TEMA7CHANGE > 0 meaning the triple exponential moving average is increasing.
-* cross_up or cross_down : example `EMA7 cross_up EMA14`
+example: `RSI_14CHANGE > 5`, this indicates that the RSI_14 has increased by 5 or more between the current candle and the lookback period
+Another common use for this would be TEMA_7_CHANGE > 0 meaning the triple exponential moving average is increasing.
+* cross_up or cross_down : example `EMA_7 cross_up EMA_14`
 
 
 
