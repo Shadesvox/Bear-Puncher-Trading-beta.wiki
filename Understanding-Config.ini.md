@@ -83,7 +83,7 @@
 > There are 2 general types of conditions - comparison operators and cross conditions
 
 > A Comparison operator is structured as: Indicator - Operator - Number or Indicator
-> A syntax example would be RSI < 40 to indicate RSI less than 40. Another example would be MFI_24 for Money Flow Index over 24 hour period.
+> A syntax example would be RSI < 40 to indicate RSI less than 40. Another example would be MFI_24 for Money Flow Index over 24 hour period. Usage: MFI_24 < 35
 
 > RSI < 40 would make the bot start looking for buys when the RSI value of a pair is below 40
 > The example above is using a default RSI time period, to use a 12 period RSI you would enter `RSI_12 < 40`
