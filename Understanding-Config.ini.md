@@ -117,11 +117,12 @@ and then also use the second set of conditions
 (these same options will be applied to sell_conditions next update)
 
 ### Trailing_Value_Buy
->Trailing buy looks for a price bottom once your buy conditions are met then follows it up x %.  
-Example: All of your buy indicator conditions are true. You have trailing_buy_value = .1, and the price on a pair has dropped to 1, the bot will now wait for the price to drop further until it starts coming back up by at least .1
+>Trailing buy looks for a price bottom once your buy conditions are met then performs a buy when it begins to come back up by the amount you have set Trailing_Value_Buy to.  
 
->This setting also affects DCA. Let's assume your DCA trigger is -3 and your trailing buy is .25 for this example    
-Example: Pair dips to -3, the bot begins trailing. Pair drops to -4, still trailing. Pair comes up to -3.75 - trigger and trailing conditions have been met so the bot triggers a buy.
+Example: All of your buy indicator conditions are true. You have trailing_value_buy = .1 - the bot will now follow the price of a pair down further until it begins to correct back up by .1%.
+
+>This setting also affects DCA. Let's assume your DCA trigger is -3 and your trailing_value_buy is .25 for this example    
+Example: Pair dips to -3%, the bot begins trailing. Pair drops to -4%, still trailing. Pair comes up to -3.75% - trigger and trailing conditions have been met so the bot triggers a buy.
 
 ### Max_Spread
 >Spread is the % difference between the ask and the bid.  
@@ -136,14 +137,15 @@ A value of 1 will not buy if there is more than a 1% gap between ask and bid.
 > Set to True to enable selling of pairs, or False to disable selling.
 
 ### Sell_Value
-> The percent profit to trigger a sell at.
+> The percent profit to trigger a sell at. Sell_Value = 1 would sell when the pair was at 1% profit.
 
 ### Max_Gain
 > The percent at which the bot will force a sell regardless of trailing. This is helpful for triggering a sell when something is pumped and then quickly dumped 5-10% by a single large sell preventing trailing from triggering until after that 5-10% sell.
 
 ### Trailing_Sell_Value
->Trailing sell looks for a price top once your buy conditions are met then follows it down x %.  
->Example: All of your sell indicator conditions are true (or just gain). You have trailing_buy_value = .1, and the price on a pair has increased to 1, the bot will now wait for the price to increase further until it starts coming back down by at least .1
+>Trailing sell looks for a price top once your sell conditions are met then follows it up x %.
+  
+>Example: All of your sell indicator conditions are true. You have trailing_sell_value = .1, and the price on a pair has increased to 1% profit, the bot will now wait for the price to increase further until corrects back down by .1%
 
 ### Stop_Loss
 > The negative percentage at which the bot will sell a pair to avoid further losses.
@@ -165,7 +167,7 @@ A value of 1 will not buy if there is more than a 1% gap between ask and bid.
 
 
 ### Max_DCA_Level
-> The max number of times you want the bot to double down. 
+> The max number of times you want the bot to double down on any given pair. 
 
 ### DCA_Timeout
-> The amount of time in minutes the bot will wait before doubling down again, assuming the % trigger is met.
+> The amount of time in minutes the bot will wait before doubling down again, assuming the DCA conditions are met.
