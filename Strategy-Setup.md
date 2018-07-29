@@ -1,4 +1,4 @@
-Documentation on all the possible indicators can be found here: [ Indicator Documentation](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Indicators)
+Documentation on all the possible indicators can be found here: [ Indicator Documentation](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Indicator-Documentation)
 
 ## indicators:
 in the indicators section you declare any indicators you would like to use in conditions. there are 2 mandatory fields and 1 optional field.
