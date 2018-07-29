@@ -7,3 +7,9 @@
 
 ### Register your Bearpuncher account and purchase a license 
 - Coming soon
+
+### Download the bot and set it up
+- Head to the appropriate section to get the bot setup and running!
+  - Windows
+  - Linux (with Desktop)
+  - Linux VPS (command line setup)
