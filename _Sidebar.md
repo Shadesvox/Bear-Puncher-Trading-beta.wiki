@@ -2,6 +2,8 @@
 
 [[Quick Start]]
 
+[[Windows Setup]]
+
 [[Installation]]
 
 [[Configurations Explained]]
