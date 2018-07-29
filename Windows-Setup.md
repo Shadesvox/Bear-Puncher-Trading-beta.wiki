@@ -23,3 +23,25 @@ Right click 'config.ini' and edit with Notepad++ just as before.
 This file sets up everything the bot does. ALL your options are setup here. The current configuration settings are examples and we encourage you to change them. You can find a detailed description of each option here:
 [Configurations Explained](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configurations-Explained)
 
+## Starting the bot
+After you've setup your strategy in config.ini you're ready to start the bot! 
+
+Simply double click 'bearpuncher.exe' and a window will open up.
+
+You will have a few prompts since it's your first time running.
+
+- Read and accept the Terms of Service (type 'y' and then enter)
+- Create your username and password
+  - Type your username at the prompt (it's case sensitive) and hit enter.
+  - Type your password, hit enter, confirm password, hit enter.
+
+Note: It's normal not to see your password as you type it in.
+
+Once you've created your username and password the bot will start! At this point you can open up your internet browser of choice and head on over to [http://localhost:5000](http://localhost:5000) and login for the first time with the username and password you just created!
+
+## Next steps
+- Check out the documentation for how to work with the web interface.
+  - WEB INTERFACE DOC LINK
+- Join us on Discord for strategy discussion and support
+  - [Join our Discord](https://discord.gg/9tKtBv7)
+
