@@ -4,7 +4,7 @@ Head on over to [Latest Release Download](https://github.com/Alkurand/Bear-Punch
 Open up the zip file and copy the contents into a folder.
 
 ## Setup your license keys
-In your Bearpuncher folder you will find 'keys.ini'. Right-click this file and select 'Edit with Notepad++' from the menu.
+In your Bearpuncher folder you will find 'keys.ini'. Open with your preferred text editor.
 
 Fill in the information as follows
 
@@ -15,7 +15,7 @@ Fill in the information as follows
 After filling this info in save the file and close it.
 
 ## Configure your trading settings
-Right click 'config.ini' and edit with Notepad++ just as before.
+Open 'config.ini' in your preferred text editor.
 
 This file controls everything the bot does. The current configuration settings are examples and we encourage you to change them. 
 
