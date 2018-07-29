@@ -12,4 +12,4 @@
 - Head to the appropriate section to get the bot setup and running!
   - Windows
   - Linux (with Desktop)
-  - Linux VPS (command line setup)
+  - Linux VPS (command line / SSH setup)
