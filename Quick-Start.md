@@ -5,5 +5,5 @@
 
 - IMPORTANT: **Make absolutely sure you save the secret somewhere safe - you won't be able to see this again later.**
 
-### Purchase a Bearpuncher license 
+### Register your Bearpuncher account and purchase a license 
 - Coming soon
