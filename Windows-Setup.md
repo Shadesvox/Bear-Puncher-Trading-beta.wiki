@@ -20,7 +20,9 @@ After filling this info in save the file and close it.
 ## Configure your trading settings
 Right click 'config.ini' and edit with Notepad++ just as before.
 
-This file sets up everything the bot does. ALL your options are setup here. The current configuration settings are examples and we encourage you to change them. You can find a detailed description of each option here:
+This file controls everything the bot does. The current configuration settings are examples and we encourage you to change them. 
+
+You can find a detailed description of each option here:
 [Configurations Explained](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configurations-Explained)
 
 ## Starting the bot
