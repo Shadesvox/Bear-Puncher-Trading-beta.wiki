@@ -1,4 +1,4 @@
-# Create an account on Binance and generate your API key.
+## Create an account on Binance and generate your API key.
 1. Navigate to [Binance](https://binance.com) and create your account. Make sure to verify your email and setup 2 Factor Authentication.
 
 2. Click the profile icon in the top right, then click 'Account'. In the section on the left marked 'API' click 'Enable'.
