@@ -1,7 +1,7 @@
 # Welcome to Bearpuncher Trading!
 Bearpunch Trader is a simple, yet powerful automated trading bot.
 
-## Installation
+## First time Setup
 Before we get started please make sure you have:
 
 * Your Bearpuncher license
