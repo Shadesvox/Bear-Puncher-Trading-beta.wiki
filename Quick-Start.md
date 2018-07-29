@@ -1,1 +1,11 @@
-Placeholder
+# Create an account on Binance and generate your API key.
+1. Navigate to [Binance](https://binance.com) and create your account. Make sure to verify your email and setup 2 Factor Authentication.
+
+2. Click the profile icon in the top right, then click 'Account'. In the section on the left marked 'API' click 'Enable'.
+
+3. Name your API key and then check your email for the confirmation. Once you follow the confirmation link you should see your API key and Secret key. Make sure that 'Enable Trading' and 'Read Info' are both enabled, and that 'withdraw' is disabled.
+
+IMPORTANT: **Make absolutely sure you save the secret somewhere safe - you won't be able to see this again later.**
+
+
+
