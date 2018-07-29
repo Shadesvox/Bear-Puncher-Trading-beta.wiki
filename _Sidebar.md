@@ -1,7 +1,7 @@
 # Initial Setup
 [[Installation]]
 
-[[Understanding Config.ini]]
+[[Configurations Explained]]
 
 [[Post Install Configuration]]
 
