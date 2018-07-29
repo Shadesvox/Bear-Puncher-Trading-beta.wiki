@@ -39,7 +39,9 @@ You will have a few prompts since it's your first time running.
 
 Note: It's normal not to see your password as you type it in.
 
-Once you've created your username and password the bot will start! At this point you can open up your internet browser of choice and head on over to [http://localhost:5000](http://localhost:5000) and login for the first time with the username and password you just created!
+Once you've created your username and password the bot will start! 
+
+At this point you can open up your internet browser of choice and head on over to [http://localhost:5000](http://localhost:5000) and login for the first time with the username and password you just created!
 
 ## Next steps
 - Check out the documentation for how to work with the web interface.
