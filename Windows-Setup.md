@@ -11,7 +11,7 @@ In your Bearpuncher folder you will find 'keys.ini'. Right-click this file and s
 
 Fill in the information as follows
 
-exchange_public_key = your binance api key
+> exchange_public_key = your binance api key
 exchange_private_key = your binance secret key
 license = your bearpuncher license you received via email when you purchased the bot
 
