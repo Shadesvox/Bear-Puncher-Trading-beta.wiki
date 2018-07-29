@@ -1,4 +1,7 @@
 # Initial Setup
+
+[[Quick Start]]
+
 [[Installation]]
 
 [[Configurations Explained]]
