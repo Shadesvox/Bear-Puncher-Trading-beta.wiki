@@ -4,8 +4,6 @@
 
 [[Windows Setup]]
 
-[[Installation]]
-
 [[Configurations Explained]]
 
 [[Post Install Configuration]]
