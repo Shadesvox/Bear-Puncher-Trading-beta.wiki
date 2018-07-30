@@ -1,19 +1,5 @@
-## Connecting to your VPS
-**If you're unfamiliar with connecting to and working with a VPS I would highly recommend watching our tutorial video. It walks you through buying a VPS all the way to having the bot running. **
-
-If the computer you're using to connect to your VPS runs Windows you will need to download two programs to connect and interact with your VPS.
-
-[PuTTy](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)(to connect)
-[WinSCP](https://winscp.net/download/WinSCP-5.13.3-Setup.exe) (to transfer files)
-
-Once these have been downloaded and installed we can connect to our VPS.
-
-First open PuTTy and fill in as seen below:  
-
-![](https://s15.postimg.cc/iq1o9zeyj/Pu_TTY.png)
-
 ## Downloading the bot
-Head on over to [Latest Release Download](https://github.com/Alkurand/Bear-Puncher-Trading-beta/releases/download/v0.2.4/bearpunchtrader_windows.zip) and save the zip file somewhere handy.
+On your local computer head on over to [Latest Release Download](https://github.com/Alkurand/Bear-Puncher-Trading-beta/releases/download/v0.2.4/bearpunchtrader_linux.zip) and save the zip file somewhere handy.
 
 Open up the zip file and copy the contents into a folder.
 
@@ -36,8 +22,33 @@ Right click 'config.ini' and edit with Notepad++ just as before.
 
 This file controls everything the bot does. The current configuration settings are examples and we encourage you to change them. 
 
-You can find a detailed description of each option here:
+You can find a detailed description of the options here:
 [Configurations Explained](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configurations-Explained)
+
+Alternatively head over to our [Discord](https://discord.gg/9tKtBv7) channel for help creating a strategy.
+
+Once you're done setting up your strategy you can save and close the file.
+
+## Connecting to your VPS
+**If you're unfamiliar with connecting to and working with a VPS I would highly recommend watching our tutorial video rather than using this text guide. It walks you through buying a VPS all the way to having the bot running. **
+
+If the computer you're using to connect to your VPS runs Windows you will need to download two programs to connect and interact with your VPS.
+
+[PuTTy](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)(to connect)
+[WinSCP](https://winscp.net/download/WinSCP-5.13.3-Setup.exe) (to transfer files)
+
+Once these have been downloaded and installed we can transfer our Bearpuncher folder over to our VPS.
+
+Open up WinSCP - you'll immediately be greeted with a box asking for some login information. Fill in 'Hostname' with your server IP address. An example of what an IP address looks like: 202.179.114.84
+
+Fill in Username/Password with the username/password for your VPS. Click 'Login'. Once the connection process has gone through you should see something like the screen below:
+
+![](https://s15.postimg.cc/ji8xmqlcb/Win_SCP_Upload.png)
+
+First open PuTTy and fill in as seen below:  
+
+![](https://s15.postimg.cc/iq1o9zeyj/Pu_TTY.png)
+
 
 ## Starting the bot
 After you've setup your strategy in config.ini you're ready to start the bot! 
