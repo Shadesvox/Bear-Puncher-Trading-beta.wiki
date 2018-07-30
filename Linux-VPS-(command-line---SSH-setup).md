@@ -10,7 +10,7 @@ Once these have been downloaded and installed we can connect to our VPS.
 
 First open PuTTy and fill in as seen below:  
 
-![](https://s15.postimg.cc/f6fqk2wsb/Pu_TTY.png)
+![](https://s15.postimg.cc/iq1o9zeyj/Pu_TTY.png)
 
 ## Downloading the bot
 Head on over to [Latest Release Download](https://github.com/Alkurand/Bear-Puncher-Trading-beta/releases/download/v0.2.4/bearpunchtrader_windows.zip) and save the zip file somewhere handy.
