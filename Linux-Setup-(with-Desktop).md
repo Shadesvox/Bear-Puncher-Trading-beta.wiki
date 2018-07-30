@@ -17,15 +17,20 @@ After filling this info in save the file and close it.
 ## Configure your trading settings
 Open 'config.ini' in your preferred text editor.
 
-This file controls everything the bot does. The current configuration settings are examples and we encourage you to change them. 
+This file controls everything the bot does. The current trading strategy settings are examples and we encourage you to change them. 
 
 You can find a detailed description of each option here:
 [Configurations Explained](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configurations-Explained)
 
 ## Starting the bot
-After you've setup your strategy in config.ini you're ready to start the bot! 
+After you've setup your strategy in config.ini you're ready to start the bot!
 
-Simply double click 'bearpuncher.exe' and a window will open up.
+There are a couple options on how you want to run the bot.
+
+#### Option One 
+- Inside your Bearpuncher folder hold down Shift -> Right click anywhere inside the folder -> 'Open in Terminal'
+  - sudo chmod +x bearpuncher
+  - ./bearpuncher 
 
 You will have a few prompts since it's your first time running.
 
