@@ -45,7 +45,8 @@ Once you've created your username and password the bot will start!
 
 At this point you can open up your internet browser of choice and head on over to [http://localhost:5000](http://localhost:5000) and login for the first time with the username and password you just created!
 
-**Note: If you're running the bot on a remote VPS you will need to navigate to yourserveripaddress:5000 instead**
+**Note: If you're running the bot on a remote VPS you will need to navigate to yourserveripaddress:5000 instead  
+It should also be noted that if on a remote VPS you will need to allow port TCP/5000 through the VPS firewall **
 
 ## Next steps
 - Check out the documentation for how to work with the web interface.
