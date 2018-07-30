@@ -6,6 +6,8 @@
 
 [[Linux Setup (with Desktop)]]
 
+[[Linux VPS (command line / SSH setup)]]
+
 [[Configurations Explained]]
 
 [[Strategy Setup]]
