@@ -11,5 +11,5 @@
 ### Download the bot and set it up
 - Head to the appropriate section to get the bot setup and running!
   - [Windows](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Windows-Setup)
-  - Linux (with Desktop)
+  - [Linux (with Desktop)](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Linux-Setup-%28with-Desktop%29)
   - Linux VPS (command line / SSH setup)
