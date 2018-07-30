@@ -1,3 +1,16 @@
+## Connecting to your VPS
+**If you're unfamiliar with connecting to and working with a VPS I would highly recommend watching our tutorial video. It walks you through buying a VPS all the way to having the bot running. **
+
+If the computer you're using to connect to your VPS runs Windows you will need to download two programs to connect and interact with your VPS.
+
+[PuTTy](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.70-installer.msi)(to connect)
+[WinSCP](https://winscp.net/download/WinSCP-5.13.3-Setup.exe) (to transfer files)
+
+Once these have been downloaded and installed we can connect to our VPS.
+
+First open PuTTy and fill in as seen below:
+![](https://imgur.com/a/uPp3wvi)
+
 ## Downloading the bot
 Head on over to [Latest Release Download](https://github.com/Alkurand/Bear-Puncher-Trading-beta/releases/download/v0.2.4/bearpunchtrader_windows.zip) and save the zip file somewhere handy.
 
