@@ -8,7 +8,8 @@ If the computer you're using to connect to your VPS runs Windows you will need t
 
 Once these have been downloaded and installed we can connect to our VPS.
 
-First open PuTTy and fill in as seen below:
+First open PuTTy and fill in as seen below:  
+
 ![](https://s15.postimg.cc/f6fqk2wsb/Pu_TTY.png)
 
 ## Downloading the bot
