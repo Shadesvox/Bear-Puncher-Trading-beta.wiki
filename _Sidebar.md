@@ -4,6 +4,8 @@
 
 [[Windows Setup]]
 
+[[Linux Setup (with Desktop)]]
+
 [[Configurations Explained]]
 
 [[Strategy Setup]]
