@@ -31,8 +31,10 @@ Another common use for this would be TEMA_7_CHANGE > 0 meaning the triple expone
 for candle patterns you input it like a simple greater than or less than.
 Some patterns have standard and inverted, like the hammer pattern below.
 
-`CDLHAMMER > 0 ` returns true for the standard hammer pattern
+`CDLHARAMI > 0 ` returns true for the standard(bullish) HARAMI pattern
 
-`CDLHAMMER < 0` returns true for the inverted hammer pattern
+`CDLHARAMI < 0` returns true for the inverted(bearish) HARAMI pattern
+
+![](http://www.onlinetradingconcepts.com/images/candlesticks/HaramiNQuptrend.gif)
 
 Note: for CDLpatterns use a time period of 0 and do not add the time period at the end of the indicator name.
