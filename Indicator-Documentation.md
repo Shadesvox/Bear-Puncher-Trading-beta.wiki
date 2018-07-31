@@ -140,6 +140,8 @@
 
 ## **Function group: Volume Indicators** 
 #### General usage:  (output) < (number) 
+| Indicator | Name | Outputs |
+| :---        |    :----:   |          ---: |
 | Chaikin A/D Line | AD | AD |
 | Chaikin A/D Oscillator | ADOSC | ADOSC |
 | On Balance Volume | OBV | OBV |
