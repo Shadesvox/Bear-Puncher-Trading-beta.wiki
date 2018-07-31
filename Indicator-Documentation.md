@@ -7,9 +7,11 @@
 > buy_condition_1 = LOWERBAND_14 GAIN -1
 
 ***
+### **Function group: Pattern Recognition**  
+### General Usage: Normal: CDLPATTERN > 0  Inverted: CDLPATTERN < 0 
+
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
-| **Function group: Pattern Recognition** | Normal: CDLPATTERN > 0 | Inverted: CDLPATTERN < 0 |
 | Two Crows | CDL2CROWS | CDL2CROWS |
 | Three Black Crows | CDL3BLACKCROWS | CDL3BLACKCROWS |
 | Three Inside Up/Down | CDL3INSIDE | CDL3INSIDE |
