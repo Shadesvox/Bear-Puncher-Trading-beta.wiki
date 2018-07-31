@@ -71,7 +71,7 @@
 | Unique 3 River | CDLUNIQUE3RIVER | ['CDLUNIQUE3RIVER'] |
 | Upside Gap Two Crows | CDLUPSIDEGAP2CROWS | ['CDLUPSIDEGAP2CROWS'] |
 | Upside/Downside Gap Three Methods | CDLXSIDEGAP3METHODS | ['CDLXSIDEGAP3METHODS'] |
-| **Function group: Momentum Indicators** | General usage (output) < (number) | Exception: MACD |
+| **Function group: Momentum Indicators** | General usage: | (output) < (number)  |
 | Average Directional Movement Index | ADX | ['ADX'] |
 | Average Directional Movement Index Rating | ADXR | ['ADXR'] |
 | Absolute Price Oscillator | APO | ['APO'] |
@@ -102,7 +102,7 @@
 | 1-day Rate-Of-Change (ROC) of a Triple Smooth EMA | TRIX | ['TRIX'] |
 | Ultimate Oscillator | ULTOSC | ['ULTOSC'] |
 | Williams' %R | WILLR | ['WILLR'] |
-| **Function group: Overlap Studies** | General usage (output) GAIN (% value) | |
+| **Function group: Overlap Studies** | General usage: | (output) GAIN (% value) |
 | Bollinger Bands | BBANDS | ['UPPERBAND', 'MIDDLEBAND', 'LOWERBAND'] |
 | Double Exponential Moving Average | DEMA | ['DEMA'] |
 | Exponential Moving Average | EMA | ['EMA'] |
