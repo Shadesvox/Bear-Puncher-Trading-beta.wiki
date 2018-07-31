@@ -138,8 +138,25 @@
 | Typical Price | TYPPRICE | TYPPRICE |
 | Weighted Close Price | WCLPRICE | WCLPRICE |
 
+## **Function group: Volume Indicators** 
+#### General usage:  (output) < (number) 
+| Chaikin A/D Line | AD | AD |
+| Chaikin A/D Oscillator | ADOSC | ADOSC |
+| On Balance Volume | OBV | OBV |
+
+
+## **Function group: Volatility Indicators**
+#### General Usage: Varies, condition or gain
+
+| Indicator | Name | Outputs |
+| :---        |    :----:   |          ---: |
+| Average True Range | ATR | ATR |
+| Normalized Average True Range | NATR | NATR |
+| True Range | TRANGE | TRANGE |
+
+
 ## **Function group: Statistic Functions**
-#### General Usage: ???
+#### General Usage: GAIN
 
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
@@ -152,18 +169,7 @@
 | Time Series Forecast | TSF | TSF |
 | Variance | VAR | VAR |
 
-## **Function group: Volatility Indicators**
-#### General Usage: ???
 
-| Indicator | Name | Outputs |
-| :---        |    :----:   |          ---: |
-| Average True Range | ATR | ATR |
-| Normalized Average True Range | NATR | NATR |
-| True Range | TRANGE | TRANGE |
-| **Function group: Volume Indicators** |  | |
-| Chaikin A/D Line | AD | AD |
-| Chaikin A/D Oscillator | ADOSC | ADOSC |
-| On Balance Volume | OBV | OBV |
 
 ## **Function group: Math Operators** 
 #### General Usage: ???
