@@ -138,8 +138,11 @@
 | Typical Price | TYPPRICE | TYPPRICE |
 | Weighted Close Price | WCLPRICE | WCLPRICE |
 
-| **Function group: Statistic Functions** |  | |
-| Beta | BETA | BETA |
+## **Function group: Statistic Functions**
+#### General Usage: ???
+
+| Indicator | Name | Outputs |
+| :---        |    :----:   |          ---: |
 | Pearsons Correlation Coefficient (r) | CORREL | CORREL |
 | Linear Regression | LINEARREG | LINEARREG |
 | Linear Regression Angle | LINEARREG_ANGLE | LINEARREG_ANGLE |
@@ -148,7 +151,12 @@
 | Standard Deviation | STDDEV | STDDEV |
 | Time Series Forecast | TSF | TSF |
 | Variance | VAR | VAR |
-| **Function group: Volatility Indicators** |  | |
+
+## **Function group: Volatility Indicators**
+#### General Usage: ???
+
+| Indicator | Name | Outputs |
+| :---        |    :----:   |          ---: |
 | Average True Range | ATR | ATR |
 | Normalized Average True Range | NATR | NATR |
 | True Range | TRANGE | TRANGE |
@@ -156,13 +164,12 @@
 | Chaikin A/D Line | AD | AD |
 | Chaikin A/D Oscillator | ADOSC | ADOSC |
 | On Balance Volume | OBV | OBV |
-| **Function group: Cycle Indicators** _(not yet working)_, |  | |
-| Hilbert Transform - Dominant Cycle Period | HT_DCPERIOD | HT_DCPERIOD |
-| Hilbert Transform - Dominant Cycle Phase | HT_DCPHASE | HT_DCPHASE |
-| Hilbert Transform - Phasor Components | HT_PHASOR | INPHASE, QUADRATURE |
-| Hilbert Transform - SineWave | HT_SINE | SINE, LEADSINE |
-| Hilbert Transform - Trend vs Cycle Mode | HT_TRENDMODE | HT_TRENDMODE |
-| **Function group: Math Operators** |  | |
+
+## **Function group: Math Operators** 
+#### General Usage: ???
+
+| Indicator | Name | Outputs |
+| :---        |    :----:   |          ---: |
 | Vector Arithmetic Add | ADD | ADD |
 | Vector Arithmetic Div | DIV | DIV |
 | Highest value over a specified period | MAX | MAX |
@@ -174,7 +181,12 @@
 | Vector Arithmetic Mult | MULT | MULT |
 | Vector Arithmetic Substraction | SUB | SUB |
 | Summation | SUM | SUM |
-| **Function group: Math Transform** |  | |
+
+## **Function group: Math Transform** 
+#### General Usage: ???
+
+| Indicator | Name | Outputs |
+| :---        |    :----:   |          ---: |
 | Vector Trigonometric ACos | ACOS | ACOS |
 | Vector Trigonometric ASin | ASIN | ASIN |
 | Vector Trigonometric ATan | ATAN | ATAN |
@@ -190,3 +202,15 @@
 | Vector Square Root | SQRT | SQRT |
 | Vector Trigonometric Tan | TAN | TAN |
 | Vector Trigonometric Tanh | TANH | TANH |
+
+
+## **Function group: Cycle Indicators** **_Not yet live/usable - in development._**
+
+| Indicator | Name | Outputs |
+| :---        |    :----:   |          ---: |
+| Hilbert Transform - Dominant Cycle Period | HT_DCPERIOD | HT_DCPERIOD |
+| Hilbert Transform - Dominant Cycle Phase | HT_DCPHASE | HT_DCPHASE |
+| Hilbert Transform - Phasor Components | HT_PHASOR | INPHASE, QUADRATURE |
+| Hilbert Transform - SineWave | HT_SINE | SINE, LEADSINE |
+| Hilbert Transform - Trend vs Cycle Mode | HT_TRENDMODE | HT_TRENDMODE |
+
