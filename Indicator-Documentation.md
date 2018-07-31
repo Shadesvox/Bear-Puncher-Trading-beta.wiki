@@ -1,4 +1,4 @@
-> Note: For most indicators the input value and the output value are the same, the output value is what's used in your "condition groups" (buy_condition_1, etc...) however some indicators have multiple outputs, for these you state the Name value in the indicators section, and use the Output in your condition group.
+> In most cases the 'Name' and 'Output' are the same, but there are exceptions to this. When an indicator has multiple outputs you would simply choose what output you want to use and write that in your condition group. When adding the indicator to the 'indicators' list in config.ini you will ALWAYS use the 'Name', not the 'Output'
 
 > Example: 
 
