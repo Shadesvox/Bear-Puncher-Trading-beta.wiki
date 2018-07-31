@@ -73,6 +73,7 @@
 | Upside/Downside Gap Three Methods | CDLXSIDEGAP3METHODS | CDLXSIDEGAP3METHODS |
 
 | Indicator | Name | Outputs |
+| :---        |    :----:   |          ---: |
 | **Function group: Momentum Indicators** | General usage: | (output) < (number)  |
 | Average Directional Movement Index | ADX | ADX |
 | Average Directional Movement Index Rating | ADXR | ADXR |
