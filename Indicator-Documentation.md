@@ -9,7 +9,6 @@
 ***
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
-
 | **Function group: Pattern Recognition** | Normal: CDLPATTERN > 0 | Inverted: CDLPATTERN < 0 |
 | Two Crows | CDL2CROWS | CDL2CROWS |
 | Three Black Crows | CDL3BLACKCROWS | CDL3BLACKCROWS |
@@ -72,7 +71,6 @@
 | Unique 3 River | CDLUNIQUE3RIVER | CDLUNIQUE3RIVER |
 | Upside Gap Two Crows | CDLUPSIDEGAP2CROWS | CDLUPSIDEGAP2CROWS |
 | Upside/Downside Gap Three Methods | CDLXSIDEGAP3METHODS | CDLXSIDEGAP3METHODS |
-
 | **Function group: Momentum Indicators** | General usage: | (output) < (number)  |
 | Average Directional Movement Index | ADX | ADX |
 | Average Directional Movement Index Rating | ADXR | ADXR |
@@ -104,7 +102,6 @@
 | 1-day Rate-Of-Change (ROC) of a Triple Smooth EMA | TRIX | TRIX |
 | Ultimate Oscillator | ULTOSC | ULTOSC |
 | Williams %R | WILLR | WILLR |
-
 | **Function group: Overlap Studies** | General usage: | (output) GAIN (% value) |
 | Bollinger Bands | BBANDS | UPPERBAND, MIDDLEBAND, LOWERBAND |
 | Double Exponential Moving Average | DEMA | DEMA |
@@ -138,17 +135,14 @@
 | Standard Deviation | STDDEV | STDDEV |
 | Time Series Forecast | TSF | TSF |
 | Variance | VAR | VAR |
-
 | **Function group: Volatility Indicators** |  | |
 | Average True Range | ATR | ATR |
 | Normalized Average True Range | NATR | NATR |
 | True Range | TRANGE | TRANGE |
-
 | **Function group: Volume Indicators** |  | |
 | Chaikin A/D Line | AD | AD |
 | Chaikin A/D Oscillator | ADOSC | ADOSC |
 | On Balance Volume | OBV | OBV |
-
 | **Function group: Cycle Indicators** _(not yet working)_, |  | |
 | Hilbert Transform - Dominant Cycle Period | HT_DCPERIOD | HT_DCPERIOD |
 | Hilbert Transform - Dominant Cycle Phase | HT_DCPHASE | HT_DCPHASE |
@@ -156,7 +150,6 @@
 | Hilbert Transform - SineWave | HT_SINE | SINE, LEADSINE |
 | Hilbert Transform - Trend vs Cycle Mode | HT_TRENDMODE | HT_TRENDMODE |
 | **Function group: Math Operators** |  | |
-
 | Vector Arithmetic Add | ADD | ADD |
 | Vector Arithmetic Div | DIV | DIV |
 | Highest value over a specified period | MAX | MAX |
@@ -168,7 +161,6 @@
 | Vector Arithmetic Mult | MULT | MULT |
 | Vector Arithmetic Substraction | SUB | SUB |
 | Summation | SUM | SUM |
-
 | **Function group: Math Transform** |  | |
 | Vector Trigonometric ACos | ACOS | ACOS |
 | Vector Trigonometric ASin | ASIN | ASIN |
