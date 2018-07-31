@@ -1,8 +1,10 @@
 # General Settings
 
+### PaperTrading
+> Set to either true or false to enable or disable paper trading. Paper trading is 'pretend' trading that allows you to test your strategies without having to risk your crypto.
 
-### Market
-> This setting determines what base asset you want to trade against. The options are BTC, ETH, and USDT.
+### Paper_Balance
+> This setting determines how much you want Bearpuncher to trade with if Paper Trading is enabled. If my Market is set to 'ETH' and I set Paper_Balance to 100 then it will act as if it has 100 ETH to trade with.
 
 ### Indicators
 > The indicators you want to use in your trading strategy.  
