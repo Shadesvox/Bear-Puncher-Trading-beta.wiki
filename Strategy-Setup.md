@@ -18,8 +18,11 @@ Lookback is set on an indicator in its declaration as:
 `indicators = EMA_24_LOOKBACK_3, EMA_12_LOOKBACK_3`
 this would use the value from 3 candles ago to calculate EMA_24_CHANGE or the starting points on a cross condition, this is evaluated as:
 EMA_24 cross_up EMA_12
+
 `x = EMA_24`
+
 `y = EMA_12`
+
 `x - y > 0 and x3 - y3 < 0`
 
 ## "conditions"
