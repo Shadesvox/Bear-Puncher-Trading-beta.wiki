@@ -26,7 +26,7 @@ You can find a detailed description of all the options in config.ini here:
 [Configurations Explained](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configurations-Explained)
 
 You can find details on how to setup a strategy here:
-[Strategy Guide](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Strategy-Guide)
+[Strategy Setup](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Strategy-Setup)
 
 Alternatively head over to our [Discord](https://discord.gg/9tKtBv7) channel for help creating a strategy.
 
