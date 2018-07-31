@@ -7,8 +7,8 @@
 > buy_condition_1 = LOWERBAND_14 GAIN -1
 
 
-### **Function group: Pattern Recognition**  
-##### General Usage: Normal: CDLPATTERN > 0  Inverted: CDLPATTERN < 0 
+## **Function group: Pattern Recognition**  
+#### General Usage: Normal: CDLPATTERN > 0  Inverted: CDLPATTERN < 0 
 
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
