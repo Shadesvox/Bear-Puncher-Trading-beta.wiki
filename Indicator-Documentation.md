@@ -204,7 +204,8 @@
 | Vector Trigonometric Tanh | TANH | TANH |
 
 
-## **Function group: Cycle Indicators** **_Not yet live/usable - in development._**
+## **Function group: Cycle Indicators** 
+### **_Not yet usable - in active development._**
 
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
