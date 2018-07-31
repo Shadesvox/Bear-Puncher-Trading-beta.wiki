@@ -45,15 +45,36 @@ Fill in Username/Password with the username/password for your VPS. Click 'Login'
 
 ![](https://s15.postimg.cc/ji8xmqlcb/Win_SCP_Upload.png)
 
+Locate your Bearpuncher folder (If you saved it to your desktop or documents then it will most likely be under C:\Users\yourusername\Desktop or \Documents).
+
+Drag the folder over to the right hand pane. You should see a progress bar and the Bearpuncher folder appear on the right. We're now done with WinSCP and can go ahead and close it. Next we will connect to your VPS in order to start the bot.
+
 First open PuTTy and fill in as seen below:  
 
 ![](https://s15.postimg.cc/iq1o9zeyj/Pu_TTY.png)
 
+You should see a new command prompt window open up asking for your login. Enter your username, hit enter, then password, and enter again. First we want to install PM2 so that closing the command prompt window doesn't close the bot. At the command prompt go ahead and type the following commands - one at a time.
+
+```
+sudo apt-get update
+sudo apt-get install npm
+sudo npm install pm2@latest -g
+```
+
 
 ## Starting the bot
-After you've setup your strategy in config.ini you're ready to start the bot! 
+In order to start the bot simply type the following commands one at a time
 
-Simply double click 'bearpuncher.exe' and a window will open up.
+```
+pm2 start /var/opt/Bearpuncer/bearpuncher-pm2.json
+pm2 startup
+pm2 save
+```
+After typing the above commands successfully we'll go ahead and look at Bearpuncher by entering the following:
+
+```
+pm2 log 0
+```
 
 You will have a few prompts since it's your first time running.
 
@@ -64,9 +85,9 @@ You will have a few prompts since it's your first time running.
 
 Note: It's normal not to see your password as you type it in.
 
-Once you've created your username and password the bot will start! 
+Once you've created your username and password the bot will start!
 
-At this point you can open up your internet browser of choice and head on over to [http://localhost:5000](http://localhost:5000) and login for the first time with the username and password you just created!
+In order for the 
 
 **Note: If you're running the bot on a remote Windows VPS you will need to navigate to yourserveripaddress:5000 instead**
 
