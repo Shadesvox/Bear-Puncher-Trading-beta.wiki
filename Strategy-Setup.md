@@ -1,11 +1,4 @@
-![](https://i.imgur.com/N30r9Sf.png)
-![](https://i.imgur.com/HuD3rCW.png)
-![](https://i.imgur.com/54cnkLP.png)
-![](https://i.imgur.com/AhTvjUW.png)
-![](https://i.imgur.com/nF6U1ji.png)
-![](https://i.imgur.com/k8K9XZk.png)
-![](https://i.imgur.com/kV8gaDV.png)
-
+![](https://imgur.com/a/JBLiB4U)
 
 Documentation on all the possible indicators can be found here: [ Indicator Documentation](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Indicator-Documentation)
 
