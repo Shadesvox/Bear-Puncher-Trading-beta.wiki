@@ -74,8 +74,8 @@
 | Upside Gap Two Crows | CDLUPSIDEGAP2CROWS | CDLUPSIDEGAP2CROWS |
 | Upside/Downside Gap Three Methods | CDLXSIDEGAP3METHODS | CDLXSIDEGAP3METHODS |
 
-### **Function group: Momentum Indicators** 
-### General usage:  (output) < (number) 
+## **Function group: Momentum Indicators** 
+#### General usage:  (output) < (number) 
 
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
@@ -109,7 +109,12 @@
 | 1-day Rate-Of-Change (ROC) of a Triple Smooth EMA | TRIX | TRIX |
 | Ultimate Oscillator | ULTOSC | ULTOSC |
 | Williams %R | WILLR | WILLR |
-| **Function group: Overlap Studies** | General usage: | (output) GAIN (% value) |
+
+## **Function group: Overlap Studies** 
+#### General usage: (output) GAIN (% value)
+
+| Indicator | Name | Outputs |
+| :---        |    :----:   |          ---: |
 | Bollinger Bands | BBANDS | UPPERBAND, MIDDLEBAND, LOWERBAND |
 | Double Exponential Moving Average | DEMA | DEMA |
 | Exponential Moving Average | EMA | EMA |
@@ -132,6 +137,7 @@
 | Median Price | MEDPRICE | MEDPRICE |
 | Typical Price | TYPPRICE | TYPPRICE |
 | Weighted Close Price | WCLPRICE | WCLPRICE |
+
 | **Function group: Statistic Functions** |  | |
 | Beta | BETA | BETA |
 | Pearsons Correlation Coefficient (r) | CORREL | CORREL |
