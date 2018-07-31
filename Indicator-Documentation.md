@@ -8,7 +8,7 @@
 
 
 ### **Function group: Pattern Recognition**  
-### General Usage: Normal: CDLPATTERN > 0  Inverted: CDLPATTERN < 0 
+##### General Usage: Normal: CDLPATTERN > 0  Inverted: CDLPATTERN < 0 
 
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
