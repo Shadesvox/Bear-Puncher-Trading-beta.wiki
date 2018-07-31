@@ -6,7 +6,6 @@ in the indicators section you declare any indicators you would like to use in co
 
 * "lookback" : this field indicates how many candles to look back for crossover and reversion strategies.  If you don't require a different value simply leave it as 1
 
-* "gain" : this value is optional and is mainly only used for moving averages but you're free to use it wherever you see fit.  "gain" scales the moving average to be used in the condition groups below.  Example: a gain of 0.995 multiplies the moving average by 0.995 so if you do price < EMA it will return true if the price is 0.5% below the EMA line. (this will be changed in the future to something that's more straight forward) 
 
 
 ## "conditions"
