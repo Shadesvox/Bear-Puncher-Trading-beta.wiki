@@ -72,7 +72,8 @@
 | Upside Gap Two Crows | CDLUPSIDEGAP2CROWS | CDLUPSIDEGAP2CROWS |
 | Upside/Downside Gap Three Methods | CDLXSIDEGAP3METHODS | CDLXSIDEGAP3METHODS |
 
-| **Function group: Momentum Indicators** | General usage: | (output) < (number)  |
+### **Function group: Momentum Indicators** 
+### General usage:  (output) < (number) 
 
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
