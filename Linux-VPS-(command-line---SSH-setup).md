@@ -22,8 +22,11 @@ Right click 'config.ini' and edit with Notepad++ just as before.
 
 This file controls everything the bot does. The current configuration settings are examples and we encourage you to change them. 
 
-You can find a detailed description of the options here:
+You can find a detailed description of all the options in config.ini here:
 [Configurations Explained](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Configurations-Explained)
+
+You can find details on how to setup a strategy here:
+[Strategy Guide](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Strategy-Guide)
 
 Alternatively head over to our [Discord](https://discord.gg/9tKtBv7) channel for help creating a strategy.
 
