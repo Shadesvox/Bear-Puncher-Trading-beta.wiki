@@ -6,6 +6,9 @@
 ### Paper_Balance
 > This setting determines how much you want Bearpuncher to trade with if Paper Trading is enabled. If my Market is set to 'ETH' and I set Paper_Balance to 100 then it will act as if it has 100 ETH to trade with.
 
+### Market
+> This determines what base currency you will be using to trade. Valid options are ETH, BTC, and USDT.
+
 ### Indicators
 > The indicators you want to use in your trading strategy.  
 > See [Strategy Setup](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Strategy-Setup) for more information.
