@@ -9,56 +9,7 @@
 ***
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
-| **Function group: Momentum Indicators** |  | |
-| Average Directional Movement Index | ADX | ['ADX'] |
-| Average Directional Movement Index Rating | ADXR | ['ADXR'] |
-| Absolute Price Oscillator | APO | ['APO'] |
-| Aroon | AROON | ['AROONDOWN', 'AROONUP'] |
-| Aroon Oscillator | AROONOSC | ['AROONOSC'] |
-| Balance Of Power | BOP | ['BOP'] |
-| Commodity Channel Index | CCI | ['CCI'] |
-| Chande Momentum Oscillator | CMO | ['CMO'] |
-| Directional Movement Index | DX | ['DX'] |
-| Moving Average Convergence/Divergence | MACD | ['MACD', 'MACDSIGNAL', 'MACDHIST'] |
-| MACD with controllable MA type | MACDEXT | ['MACD', 'MACDSIGNAL', 'MACDHIST'] |
-| Moving Average Convergence/Divergence Fix 12/26 | MACDFIX | ['MACD', 'MACDSIGNAL', 'MACDHIST'] |
-| Money Flow Index | MFI | ['MFI'] |
-| Minus Directional Indicator | MINUS_DI | ['MINUS_DI'] |
-| Minus Directional Movement | MINUS_DM | ['MINUS_DM'] |
-| Momentum | MOM | ['MOM'] |
-| Plus Directional Indicator | PLUS_DI | ['PLUS_DI'] |
-| Plus Directional Movement | PLUS_DM | ['PLUS_DM'] |
-| Percentage Price Oscillator | PPO | ['PPO'] |
-| Rate of change : ((price/prevPrice)-1)*100 | ROC | ['ROC'] |
-| Rate of change Percentage: (price-prevPrice)/prevPrice | ROCP | ['ROCP'] |
-| Rate of change ratio: (price/prevPrice) | ROCR | ['ROCR'] |
-| Rate of change ratio 100 scale: (price/prevPrice)*100 | ROCR100 | ['ROCR100'] |
-| Relative Strength Index | RSI | ['RSI'] |
-| Stochastic | STOCH | ['SLOWK', 'SLOWD'] |
-| Stochastic Fast | STOCHF | ['FASTK', 'FASTD'] |
-| Stochastic Relative Strength Index | STOCHRSI | ['FASTK', 'FASTD'] |
-| 1-day Rate-Of-Change (ROC) of a Triple Smooth EMA | TRIX | ['TRIX'] |
-| Ultimate Oscillator | ULTOSC | ['ULTOSC'] |
-| Williams' %R | WILLR | ['WILLR'] |
-| **Function group: Overlap Studies** |  | |
-| Bollinger Bands | BBANDS | ['UPPERBAND', 'MIDDLEBAND', 'LOWERBAND'] |
-| Double Exponential Moving Average | DEMA | ['DEMA'] |
-| Exponential Moving Average | EMA | ['EMA'] |
-| Hilbert Transform - Instantaneous Trendline | HT_TRENDLINE | ['HT_TRENDLINE'] |
-| Kaufman Adaptive Moving Average | KAMA | ['KAMA'] |
-| Moving average | MA | ['MA'] |
-| MESA Adaptive Moving Average | MAMA | ['MAMA', 'FAMA'] |
-| Moving average with variable period | MAVP | ['MAVP'] |
-| MidPoint over period | MIDPOINT | ['MIDPOINT'] |
-| Midpoint Price over period | MIDPRICE | ['MIDPRICE'] |
-| Parabolic SAR | SAR | ['SAR'] |
-| Parabolic SAR - Extended | SAREXT | ['SAREXT'] |
-| Simple Moving Average | SMA | ['SMA'] |
-| Triple Exponential Moving Average (T3) | T3 | ['T3'] |
-| Triple Exponential Moving Average | TEMA | ['TEMA'] |
-| Triangular Moving Average | TRIMA | ['TRIMA'] |
-| Weighted Moving Average | WMA | ['WMA'] |
-| **Function group: Pattern Recognition** |  | |
+| **Function group: Pattern Recognition** | Normal: CDLPATTERN > 0 | Inverted: CDLPATTERN < 0 |
 | Two Crows | CDL2CROWS | ['CDL2CROWS'] |
 | Three Black Crows | CDL3BLACKCROWS | ['CDL3BLACKCROWS'] |
 | Three Inside Up/Down | CDL3INSIDE | ['CDL3INSIDE'] |
@@ -120,6 +71,55 @@
 | Unique 3 River | CDLUNIQUE3RIVER | ['CDLUNIQUE3RIVER'] |
 | Upside Gap Two Crows | CDLUPSIDEGAP2CROWS | ['CDLUPSIDEGAP2CROWS'] |
 | Upside/Downside Gap Three Methods | CDLXSIDEGAP3METHODS | ['CDLXSIDEGAP3METHODS'] |
+| **Function group: Momentum Indicators** | General usage (output) < (number) | Exception: MACD |
+| Average Directional Movement Index | ADX | ['ADX'] |
+| Average Directional Movement Index Rating | ADXR | ['ADXR'] |
+| Absolute Price Oscillator | APO | ['APO'] |
+| Aroon | AROON | ['AROONDOWN', 'AROONUP'] |
+| Aroon Oscillator | AROONOSC | ['AROONOSC'] |
+| Balance Of Power | BOP | ['BOP'] |
+| Commodity Channel Index | CCI | ['CCI'] |
+| Chande Momentum Oscillator | CMO | ['CMO'] |
+| Directional Movement Index | DX | ['DX'] |
+| Moving Average Convergence/Divergence | MACD | ['MACD', 'MACDSIGNAL', 'MACDHIST'] |
+| MACD with controllable MA type | MACDEXT | ['MACD', 'MACDSIGNAL', 'MACDHIST'] |
+| Moving Average Convergence/Divergence Fix 12/26 | MACDFIX | ['MACD', 'MACDSIGNAL', 'MACDHIST'] |
+| Money Flow Index | MFI | ['MFI'] |
+| Minus Directional Indicator | MINUS_DI | ['MINUS_DI'] |
+| Minus Directional Movement | MINUS_DM | ['MINUS_DM'] |
+| Momentum | MOM | ['MOM'] |
+| Plus Directional Indicator | PLUS_DI | ['PLUS_DI'] |
+| Plus Directional Movement | PLUS_DM | ['PLUS_DM'] |
+| Percentage Price Oscillator | PPO | ['PPO'] |
+| Rate of change : ((price/prevPrice)-1)*100 | ROC | ['ROC'] |
+| Rate of change Percentage: (price-prevPrice)/prevPrice | ROCP | ['ROCP'] |
+| Rate of change ratio: (price/prevPrice) | ROCR | ['ROCR'] |
+| Rate of change ratio 100 scale: (price/prevPrice)*100 | ROCR100 | ['ROCR100'] |
+| Relative Strength Index | RSI | ['RSI'] |
+| Stochastic | STOCH | ['SLOWK', 'SLOWD'] |
+| Stochastic Fast | STOCHF | ['FASTK', 'FASTD'] |
+| Stochastic Relative Strength Index | STOCHRSI | ['FASTK', 'FASTD'] |
+| 1-day Rate-Of-Change (ROC) of a Triple Smooth EMA | TRIX | ['TRIX'] |
+| Ultimate Oscillator | ULTOSC | ['ULTOSC'] |
+| Williams' %R | WILLR | ['WILLR'] |
+| **Function group: Overlap Studies** | General usage (output) GAIN (% value) | |
+| Bollinger Bands | BBANDS | ['UPPERBAND', 'MIDDLEBAND', 'LOWERBAND'] |
+| Double Exponential Moving Average | DEMA | ['DEMA'] |
+| Exponential Moving Average | EMA | ['EMA'] |
+| Hilbert Transform - Instantaneous Trendline | HT_TRENDLINE | ['HT_TRENDLINE'] |
+| Kaufman Adaptive Moving Average | KAMA | ['KAMA'] |
+| Moving average | MA | ['MA'] |
+| MESA Adaptive Moving Average | MAMA | ['MAMA', 'FAMA'] |
+| Moving average with variable period | MAVP | ['MAVP'] |
+| MidPoint over period | MIDPOINT | ['MIDPOINT'] |
+| Midpoint Price over period | MIDPRICE | ['MIDPRICE'] |
+| Parabolic SAR | SAR | ['SAR'] |
+| Parabolic SAR - Extended | SAREXT | ['SAREXT'] |
+| Simple Moving Average | SMA | ['SMA'] |
+| Triple Exponential Moving Average (T3) | T3 | ['T3'] |
+| Triple Exponential Moving Average | TEMA | ['TEMA'] |
+| Triangular Moving Average | TRIMA | ['TRIMA'] |
+| Weighted Moving Average | WMA | ['WMA'] |
 | Function group: Price Transform, |  | |
 | Average Price | AVGPRICE | ['AVGPRICE'] |
 | Median Price | MEDPRICE | ['MEDPRICE'] |
