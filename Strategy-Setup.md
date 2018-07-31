@@ -54,4 +54,6 @@ Some patterns have standard and inverted, like the hammer pattern below.
 
 ![](http://www.onlinetradingconcepts.com/images/candlesticks/HaramiNQuptrend.gif)
 
+[source](http://www.onlinetradingconcepts.com/TechnicalAnalysis/Candlesticks/Harami.html)
+
 Note: for CDLpatterns use a time period of 0 and do not add the time period at the end of the indicator name.
