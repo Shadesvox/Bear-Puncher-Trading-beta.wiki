@@ -90,9 +90,10 @@ Note: It's normal not to see your password as you type it in.
 
 Once you've created your username and password the bot will start!
 
-In order for the 
+If you want to view the web interface remotely (that is look at your VPS's bot from your home computer) you will need to open port 5000 on the VPS's firewall. The method of doing this varies depending on what Linux distribution you're running. If you're unsure how to do this please reach out to us in Discord. 
 
-**Note: If you're running the bot on a remote Windows VPS you will need to navigate to yourserveripaddress:5000 instead**
+Once the port has been opened head on over to 
+> yourserveripaddress:5000
 
 ## Next steps
 - Check out the documentation for how to work with the web interface.
