@@ -1,7 +1,7 @@
 # General Settings
 
 ### PaperTrading
-> Set to either true or false to enable or disable paper trading. Paper trading is 'pretend' trading that allows you to test your strategies without having to risk your crypto.
+> Set to either true or false to enable or disable paper trading. Paper trading is 'pretend' trading that allows you to test your strategies without having to risk your crypto. **If this is changed from 'True' to 'False' or vice-versa Bearpuncher must be restarted for the change to take effect.**
 
 ### Paper_Balance
 > This setting determines how much you want Bearpuncher to trade with if Paper Trading is enabled. If my Market is set to 'ETH' and I set Paper_Balance to 100 then it will act as if it has 100 ETH to trade with.
@@ -20,7 +20,7 @@
 > Set to True to disable buying new pairs, or False to set bot to buy/sell normally.
 
 ### Candle_Period
-> Candle period defines how long each candle is, valid options are 1m, 5m, 15m, 30m, 1h, 2h, 4h, 1d, 1w  
+> Candle period defines how long each candle is, valid options are 1m, 5m, 15m, 30m, 1h, 2h, 4h, 1d, 1w. **If this is changed Bearpuncher must be restarted for the change to take effect. **
 
 ### Dust_Value
 > This should be 0.019 if you're trading against ETH, or 0.0019 if you're trading against BTC.
