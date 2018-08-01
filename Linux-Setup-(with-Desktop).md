@@ -17,9 +17,6 @@ You can find details on how to setup a strategy here:
 ## Starting the bot
 After you've setup your strategy in config.ini you're ready to start the bot!
 
-There are a couple options on how you want to run the bot.
-
-#### Option One 
 - Inside your Bearpuncher folder hold down Shift -> Right click anywhere inside the folder -> 'Open in Terminal'
   - sudo chmod +x bearpuncher
   - ./bearpuncher 
@@ -36,7 +33,7 @@ You will have a few prompts since it's your first time running.
 - Enter your Bearpuncer license key - copying over same as above
 
 
-Once you've created your username and password the bot will start! 
+Once you've created you've filled in all the info the bot will start!
 
 At this point you can open up your internet browser of choice and head on over to [http://localhost:5000](http://localhost:5000) and login for the first time with the username and password you just created!
 
