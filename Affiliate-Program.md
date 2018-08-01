@@ -11,6 +11,7 @@ We've setup a great affiliate program for those of you who are interested in spr
 
 Note: All dollar amounts are in USD.
 
-In order to get started all you need to do is register here: 
+In order to get started all you need to do is register here:
+https://bearpunchertrading.com/affiliate-register-page/
 
 Once you've registered and logged in make sure you grab your referral link so you can get those commissions! All commission eligible sales must originate from someone clicking your referral link!
