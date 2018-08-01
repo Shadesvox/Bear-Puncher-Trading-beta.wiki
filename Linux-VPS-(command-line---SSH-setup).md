@@ -96,8 +96,6 @@ Once the port has been opened head on over to
 > yourserveripaddress:5000
 
 ## Next steps
-- Check out the documentation for how to work with the web interface.
-  - WEB INTERFACE DOC LINK
 - Join us on Discord for strategy discussion and support
   - [Join our Discord](https://discord.gg/9tKtBv7)
 
