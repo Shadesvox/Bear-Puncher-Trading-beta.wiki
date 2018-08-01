@@ -31,9 +31,7 @@ You can find details on how to setup a strategy here:
 ## Starting the bot
 After you've setup your strategy in config.ini you're ready to start the bot! 
 
-Simply right click -> Run as administrator 'bearpuncher.exe' and a window will open up. 
-
-_If the window immediately closes simply open Bearpuncher.log and it will show you what error occurred. Any time you run into issues we will want to see Bearpuncher.log_
+Simply double click 'bearpuncher.exe' and a window will open up. 
 
 You will have a few prompts since it's your first time running.
 
@@ -44,11 +42,15 @@ You will have a few prompts since it's your first time running.
 
 Note: It's normal not to see your password as you type it in.
 
-Once you've created your username and password the bot will start! 
+Once you've created your username and password the bot will start! It will take 30 seconds to a minute for
+the bot to populate candles and launch the web interface.
 
 At this point you can open up your internet browser of choice and head on over to [http://localhost:5000](http://localhost:5000) and login for the first time with the username and password you just created!
 
 **Note: If you're running the bot on a remote Windows VPS you will need to navigate to yourserveripaddress:5000 instead**
+
+If you're running into errors or Bearpuncher closes right after you start it head over to our common errors for solutions:
+-common errors
 
 ## Next steps
 - Check out the documentation for how to work with the web interface.
