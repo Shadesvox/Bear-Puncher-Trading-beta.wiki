@@ -7,4 +7,4 @@ We've setup a great affiliate program for those of you who are interested in spr
 | Basic | Starting Rank | 10% | None |
 | Member | 50 | 15% | $500.00 |
 | Expert | 150 | 20% | $1,000.00 |
-| Professional | 400 | 30% | $2,500 |
+| Professional | 400 | 30% | $2,500.00 |
