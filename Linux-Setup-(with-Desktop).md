@@ -3,17 +3,6 @@ Head on over to [Latest Release Download](https://github.com/Alkurand/Bear-Punch
 
 Open up the zip file and copy the contents into a folder.
 
-## Setup your license keys
-In your Bearpuncher folder you will find 'keys.ini'. Open with your preferred text editor.
-
-Fill in the information as follows
-
-> exchange_public_key = your binance api key  
-> exchange_private_key = your binance secret key  
-> license = your bearpuncher license you received via email when you purchased the bot
-
-After filling this info in save the file and close it.
-
 ## Configure your trading settings
 Open 'config.ini' in your preferred text editor.
 
@@ -41,8 +30,11 @@ You will have a few prompts since it's your first time running.
 - Create your username and password
   - Type your username at the prompt (it's case sensitive) and hit enter.
   - Type your password, hit enter, confirm password, hit enter.
+  - Note: It's normal not to see your password as you type it in.
+- Enter your Binance API Key (Copy-> Right click anywhere in the Bearpuncher window to paste), hit enter
+- Enter your Binance API Secret - copying over same as above
+- Enter your Bearpuncer license key - copying over same as above
 
-Note: It's normal not to see your password as you type it in.
 
 Once you've created your username and password the bot will start! 
 
