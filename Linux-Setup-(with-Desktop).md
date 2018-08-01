@@ -33,7 +33,8 @@ You will have a few prompts since it's your first time running.
 - Enter your Bearpuncer license key - copying over same as above
 
 
-Once you've created you've filled in all the info the bot will start!
+Once you've filled in the above info the bot will start! It will take 30 seconds to a minute for
+the bot to populate candles and launch the web interface.
 
 At this point you can open up your internet browser of choice and head on over to [http://localhost:5000](http://localhost:5000) and login for the first time with the username and password you just created!
 
