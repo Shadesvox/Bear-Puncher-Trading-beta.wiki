@@ -80,7 +80,8 @@ You will have a few prompts since it's your first time running.
 - Enter your Bearpuncer license key - copying over same as above
 
 
-Once you've filled in the above info the bot will start!
+Once you've filled in the above info the bot will start! It will take 30 seconds to a minute for
+the bot to populate candles and launch the web interface.
 
 If you want to view the web interface remotely (that is look at your VPS's bot from your home computer) you will need to open port 5000 on the VPS's firewall. The method of doing this varies depending on what Linux distribution you're running. If you're unsure how to do this please reach out to us in Discord. 
 
