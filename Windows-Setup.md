@@ -31,7 +31,9 @@ You can find details on how to setup a strategy here:
 ## Starting the bot
 After you've setup your strategy in config.ini you're ready to start the bot! 
 
-Simply double click 'bearpuncher.exe' and a window will open up.
+Simply right click -> Run as administrator 'bearpuncher.exe' and a window will open up. 
+
+_If the window immediately closes simply open Bearpuncher.log and it will show you what error occurred. Any time you run into issues we will want to see Bearpuncher.log_
 
 You will have a few prompts since it's your first time running.
 
