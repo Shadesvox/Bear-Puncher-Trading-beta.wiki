@@ -14,3 +14,5 @@
 [[Strategy Setup]]
 
 [[Indicator Documentation]]
+
+[[Common Issues]]
