@@ -54,8 +54,6 @@ At this point you can open up your internet browser of choice and head on over t
 _If you have a Linux VPS and are stuck or confused I highly recommend checking out our Discord support channel as we have Linux experts available to help you through it._
 
 ## Next steps
-- Check out the documentation for how to work with the web interface.
-  - WEB INTERFACE DOC LINK
 - Join us on Discord for strategy discussion and support
   - [Join our Discord](https://discord.gg/9tKtBv7)
 
