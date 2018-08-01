@@ -16,3 +16,5 @@
 [[Indicator Documentation]]
 
 [[Common Issues]]
+
+[[Affiliate Program]]
