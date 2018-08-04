@@ -24,7 +24,7 @@ Q: How do I get paid and how often?
 Q: I know someone bought using my referral link, but I wasn't credited for the referral!
 > A: This can happen when someone closes the Paypal 'Payment Complete' page before being redirected back to our site. There is a big 'Return to Merchant' button and it auto-redirects after 10 seconds. This is an issue with Paypal's order flow, there is nothing we can do as until the customer has actually paid we cannot credit the referral - and there is no way to confirm where the order came from until they are redirected back.
 
-If you know the persons Paypal email and order # you can email support@bearpunchertrading.com and we will assist in getting things sorted out.
+> If you know the persons Paypal email and order # you can email support@bearpunchertrading.com and we will assist in getting things sorted out.
 
 
 
