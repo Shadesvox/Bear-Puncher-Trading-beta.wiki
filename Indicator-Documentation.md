@@ -2,7 +2,7 @@
 
 > Example: 
 
-> indicators = BBANDS_14
+> indicators = BBANDS_14 -> LOWERBAND_14, MIDDLEBAND_14, UPPERBAND_14 (the last 3 values starting with LOWERBAND would be used in a condition)
 
 > buy_condition_1 = LOWERBAND_14 GAIN -1
 
