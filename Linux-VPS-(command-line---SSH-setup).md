@@ -22,7 +22,7 @@ Alternatively head over to our [Discord](https://discord.gg/9tKtBv7) channel for
 Once you're done setting up your strategy you can save and close the file.
 
 ## Connecting to your VPS
-**If you're unfamiliar with connecting to and working with a VPS I would highly recommend heading over to our Discord where you can get a helping hand from our support. **
+**If you're unfamiliar with connecting to and working with a VPS I would highly recommend heading over to our Discord where you can get a helping hand from our support.** 
 
 If the computer you're using to connect to your VPS runs Windows you will need to download two programs to connect and interact with your VPS.
 
