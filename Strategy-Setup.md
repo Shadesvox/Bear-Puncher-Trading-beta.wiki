@@ -8,7 +8,7 @@
 
 Documentation on all the possible indicators can be found here: [ Indicator Documentation](https://github.com/Alkurand/Bear-Puncher-Trading-beta/wiki/Indicator-Documentation)
 
-## indicators(WIP):
+## Indicators:
 in the indicators section you declare any indicators you would like to use in conditions. Every indicator has a preset time period (these are not listed yet) or you can set the time period by declaring it after the indicator as `_N` after the indicator.
 A default EMA would be declared as: 
 `indicators = EMA`
@@ -33,7 +33,7 @@ EMA_24 cross_up EMA_12
 
 `x - y > 0 and x3 - y3 < 0`
 
-## "conditions"
+## Conditions
 There are 3 types of conditions currently available
 * simple greater than or less than, denoted as `[indicator]_[timeperiod] < [value] `
 
