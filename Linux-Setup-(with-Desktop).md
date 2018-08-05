@@ -39,7 +39,7 @@ the bot to populate candles and launch the web interface.
 At this point you can open up your internet browser of choice and head on over to [http://localhost:5000](http://localhost:5000) and login for the first time with the username and password you just created!
 
 **Note: If you're running the bot on a remote VPS you will need to navigate to yourserveripaddress:5000 instead**  
-**You will likely also need to allow port TCP/5000 through the VPS firewall. **
+**You will likely also need to allow port TCP/5000 through the VPS firewall.**
 
 _If you have a Linux VPS and are stuck or confused I highly recommend checking out our Discord support channel as we have Linux experts available to help you through it._
 
