@@ -7,6 +7,11 @@
   - In your Bearpuncher folder open up bearpuncher.log with Notepad++. It will list any errors that are causing an issue.
 The most common causes are an invalid license, and incorrect API key/secret
 
+- I'm getting an error when I run bearpuncher
+  - Before doing anything else go into your bearpuncher folder and then into the 'setup' folder. Double click the 
+ vc_redist_installer. Accept the terms when they pop up and allow it to install. When it is finished run bearpuncher.exe 
+ again.
+
 ### Linux
 - When I try and ./bearpuncher to run nothing happens or I receive a 'No such file' error.
   - In terminal type 'chmod +x bearpuncher' and then try to ./bearpuncher again
