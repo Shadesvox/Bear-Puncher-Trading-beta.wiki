@@ -47,7 +47,7 @@
 
 >Info- Market info logging, buy/sell logging. This information can all be seen through the web interface as well.
 
->WARN - Extremely minimal logging. Only errors that cause a crash will be logged. **Recommended**
+>WARN - Minimal logging. Only errors that cause a crash will be logged. **Recommended**
 
 
 # Market Change Settings
