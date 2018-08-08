@@ -45,9 +45,9 @@
 
 >Debug - Verbose logging. Set this if you want to see everything. **WARNING: _This will result in a very large log file!_**
 
->Info- Logs market info, buy, sells, and possible buys/sells. **Recommended**
+>Info- Market info logging, buy/sell logging. This information can all be seen through the web interface as well.
 
->Critical - Extremely minimal logging. Only errors that cause a crash will be logged.
+>WARN - Extremely minimal logging. Only errors that cause a crash will be logged. **Recommended**
 
 
 # Market Change Settings
