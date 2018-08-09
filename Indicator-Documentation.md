@@ -174,7 +174,7 @@
 
 
 ## **Function group: Math Operators** 
-#### General Usage: ???
+#### General Usage: Work in progress
 
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
@@ -191,7 +191,7 @@
 | Summation | SUM | SUM |
 
 ## **Function group: Math Transform** 
-#### General Usage: ???
+#### General Usage: Work in progress
 
 | Indicator | Name | Outputs |
 | :---        |    :----:   |          ---: |
