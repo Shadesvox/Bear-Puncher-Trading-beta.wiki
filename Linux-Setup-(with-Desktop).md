@@ -1,9 +1,9 @@
-==== Download the bot ====
+## Download the bot
 Head on over to [Latest Release Download](https://github.com/Alkurand/Bear-Puncher-Trading-beta/releases/download/v0.2.4/bearpunchtrader_linux.zip) and save the zip file somewhere handy.
 
 Open up the zip file and copy the contents into a folder.
 
-==== Configure your trading settings ====
+## Configure your trading settings
 Open 'config.ini' in your preferred text editor.
 
 This file controls everything the bot does. The current trading strategy settings are examples and we encourage you to change them. 
